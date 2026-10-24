@@ -173,7 +173,7 @@ public class MainActivity extends Activity {
                 runOnUiThread(() -> {
                     if (isDestroyed() || run != load || page != tab) return;
                     loading = false; all.clear(); all.addAll(found); filter();
-                    if (page == 0 && (Profile.inside(this) || Profile.other(this) != null)) status.setText(found.size() + t(" cloned apps · separate logins and data", " копия · отделни акаунти и данни"));
+                    if (page == 0 && (Profile.inside(this) || Profile.other(this) != null)) status.setText(found.size() + (found.size() == 1 ? t(" clone · separate logins and data", " копие · отделни акаунти и данни") : t(" clones · separate logins and data", " копия · отделни акаунти и данни")));
                 });
             } catch (RuntimeException err) {
                 runOnUiThread(() -> { if (!isDestroyed() && run == load) { loading = false; all.clear(); shown.clear(); rows.notifyDataSetChanged(); empty.setText(t("Could not load apps. Turn on Work apps and tap Refresh.\n", "Включи работния профил и натисни Обнови.\n") + err.getMessage()); empty.setVisibility(View.VISIBLE); } });

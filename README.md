@@ -12,6 +12,8 @@ Make a second copy of an Android app and use another account. Each copy has its 
 
 Supports Android 9 and newer. No root, Shizuku, ads or sign-up required. English and Bulgarian are included; the initial language follows the phone.
 
+If Android asks to allow installations from App Cloner, allow it for the copy inside the work profile, then return to finish cloning.
+
 ## What to expect
 
 - Android normally allows one extra copy of each app in the work profile. This is not an unlimited-clone emulator.
@@ -28,6 +30,8 @@ Supports Android 9 and newer. No root, Shizuku, ads or sign-up required. English
 Use JDK 17 and Android SDK 35. Run `./gradlew :app:lintDebug :app:assembleDebug`.
 
 For a signed release, set `CLONER_KEYSTORE`, `CLONER_STORE_PASS` and `CLONER_KEY_PASS`. The key alias is `app-cloner`. Run `./gradlew :app:lintRelease :app:assembleRelease`. Keep the signing key private and use the same key for updates.
+
+You can also build a signed APK directly with the Android SDK tools, without Gradle downloads: set `JAVA_HOME`, `ANDROID_HOME` and the three signing settings, then run `python3 scripts/build-apk.py`. The APK and SHA-256 checksum are written to `release/`.
 
 App cloning works entirely on the phone. The app does not request internet access or send app/account data to a server.
 
