@@ -12,6 +12,7 @@ build:
   before_script:
     - apt-get update -qq && apt-get install -y -qq python3 unzip
     - python3 scripts/setup-sdk.py
+    - python3 scripts/prepare-engine.py
     - chmod +x gradlew
   script:
     - ./gradlew --no-daemon --max-workers=2 :app:lintDebug :app:assembleDebug

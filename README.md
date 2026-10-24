@@ -1,38 +1,40 @@
 # Vyperia App Cloner
 
-Make a second copy of an Android app and use another account. Each copy has its own login, settings and app data.
+Make multiple copies of an app, keep their data separate, and give each copy its own look. The default theme is midnight purple.
 
 ## Use it
 
-1. Install the APK and open **App Cloner**.
-2. Tap **Set up clone space** and finish Android's setup screen.
-3. Open **Add apps**, choose an app and tap **Clone**.
-4. Open the new copy and sign in with another account.
-5. Tap a clone and choose **Add to home screen**, or drag its icon from your launcher's Work apps.
+1. Open **Add apps** and pick an installed app.
+2. Enter how many fresh copies you want and tap **Create copies**.
+3. Open a copy and sign in with the account you want to use.
+4. Use its menu for **Name & icon**, **Add to home screen**, **Make another copy**, **Stop**, **Reset**, or **Delete**.
 
-Supports Android 9 and newer. No root, Shizuku, ads or sign-up required. English and Bulgarian are included; the initial language follows the phone.
+Change a copy's name, choose a photo or letter icon, pick its tile/badge color, hide its badge, save a note, or mark it as a favorite. Pinned shortcuts update when their saved name or icon changes. Settings also include compact rows, sorting, default badges and purple accent choices.
 
-If Android asks to allow installations from App Cloner, allow it for the copy inside the work profile, then return to finish cloning.
+## Copies and compatibility
 
-## What to expect
+- Sandbox mode has no fixed clone-count limit in App Cloner. Available storage, memory and the engine's process pool still limit how many copies can be stored or run at once.
+- Each sandbox copy gets a separate virtual user and app-data directory. Sandbox copies run within the host app's Android identity; this is not a separate phone or a hardware security boundary.
+- App compatibility varies. Device integrity checks, Google sign-in, notifications, native libraries and newer Android changes can prevent an app from working.
+- Work profile mode remains available for one additional native copy per app. Existing work-profile copies and their old shortcuts are retained during updates.
+- Names and icons are used in App Cloner and its pinned shortcuts. They do not rewrite the app's own branding or Android's package information.
+- Resetting or deleting a copy removes that copy's login and saved data. Uninstalling App Cloner removes its sandbox copies.
+- This build contains the ARM64 sandbox engine. Root and Shizuku are not required by App Cloner.
 
-- Android normally allows one extra copy of each app in the work profile. This is not an unlimited-clone emulator.
-- The phone needs work profile support and an available work profile slot. An existing work profile is never replaced.
-- Copies keep the original app signature. Single and split APK installations are supported.
-- App updates are shared between copies. App data and logins are separate.
-- A separate profile does not guarantee that a service treats it as another device, allows another account, or supports every feature.
-- Home screen shortcut support depends on the launcher. Work apps can also appear in the app drawer or a Work folder.
-- Resetting or removing a clone affects that copy. Removing the work profile deletes all clone data.
-- Pause the Work profile from Android's quick settings to stop all clones together.
+## Verified build
+
+Version 2.0.0 was built and passed Android lint. On a nubia NX809J running Android 16, two copies of Phone Cloner retained different language settings, switched between already-open copies, and opened independently from home-screen shortcuts. Custom names, letter icons and an imported PNG icon were also checked. This is a compatibility sample, not a claim that every app works.
 
 ## Build
 
-Use JDK 17 and Android SDK 35. Run `./gradlew :app:lintDebug :app:assembleDebug`.
+Use JDK 17, Android SDK 35 and NDK 27.0.12077973.
 
-For a signed release, set `CLONER_KEYSTORE`, `CLONER_STORE_PASS` and `CLONER_KEY_PASS`. The key alias is `app-cloner`. Run `./gradlew :app:lintRelease :app:assembleRelease`. Keep the signing key private and use the same key for updates.
+```sh
+python3 scripts/setup-sdk.py
+python3 scripts/prepare-engine.py
+./gradlew :app:assembleDebug :app:lintDebug
+```
 
-You can also build a signed APK directly with the Android SDK tools, without Gradle downloads: set `JAVA_HOME`, `ANDROID_HOME` and the three signing settings, then run `python3 scripts/build-apk.py`. The APK and SHA-256 checksum are written to `release/`.
+For a signed release, set `CLONER_KEYSTORE`, `CLONER_STORE_PASS` and `CLONER_KEY_PASS`, then run `python3 scripts/build-apk.py`. The signing key alias is `app-cloner`; use the original private signing backup to make compatible updates.
 
-App cloning works entirely on the phone. The app does not request internet access or send app/account data to a server.
-
-Android references: [work profile isolation](https://source.android.com/docs/devices/admin/managed-profiles), [profile provisioning](https://developer.android.com/reference/android/app/admin/DevicePolicyManager#ACTION_PROVISION_MANAGED_PROFILE), [APK installation sessions](https://developer.android.com/reference/android/content/pm/PackageInstaller.Session), [home screen shortcuts](https://developer.android.com/develop/ui/views/launch/shortcuts/creating-shortcuts#pinned).
+The sandbox source is pinned and checked before use. See [THIRD_PARTY.md](THIRD_PARTY.md) for attribution and local changes. Clone management stays on the phone; cloned apps use the network according to their own behavior. Upstream log sharing and its optional integrity bridge are disabled in this build.

@@ -17,7 +17,14 @@ public class LaunchActivity extends Activity {
         super.onCreate(state);
         try {
             Uri data = getIntent().getData();
-            if (data == null || !"appcloner".equals(data.getScheme()) || !"launch".equals(data.getHost()) || data.getPathSegments().size() != 2) throw new IllegalArgumentException("Invalid shortcut.");
+            if (data == null || !"appcloner".equals(data.getScheme()) || data.getPathSegments().size() != 2) throw new IllegalArgumentException("Invalid shortcut.");
+            if ("sandbox".equals(data.getHost())) {
+                int id=Integer.parseInt(data.getPathSegments().get(0));
+                String pkg=data.getPathSegments().get(1);
+                for (Apps.App app : Sandbox.list(this)) if (app.virt==id && app.pkg.equals(pkg)) { Sandbox.open(this,app); finish(); return; }
+                throw new IllegalArgumentException("This clone has been removed.");
+            }
+            if (!"launch".equals(data.getHost())) throw new IllegalArgumentException("Invalid shortcut.");
             UserManager users = getSystemService(UserManager.class);
             UserHandle user = users.getUserForSerialNumber(Long.parseLong(data.getPathSegments().get(0)));
             String pkg = data.getPathSegments().get(1);

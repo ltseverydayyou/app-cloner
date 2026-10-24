@@ -1,7 +1,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
-    <application android:label="App Cloner" android:icon="@drawable/ic_app" android:allowBackup="false" android:theme="@style/AppTheme" android:supportsRtl="true">
+    <uses-permission android:name="android.permission.REORDER_TASKS" />
+    <application android:name=".ClonerApp" android:label="App Cloner" android:icon="@drawable/ic_app" android:allowBackup="false" android:theme="@style/AppTheme" android:supportsRtl="true">
+        <activity android:name=".EditActivity" android:exported="false" />
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
         </activity>

@@ -16,4 +16,4 @@ if not tool.exists():
     for path in tool.parent.iterdir():
         path.chmod(0o755)
 subprocess.run([str(tool), f"--sdk_root={sdk}", "--licenses"], input="y\n" * 60, text=True, check=True, stdout=subprocess.DEVNULL)
-subprocess.run([str(tool), f"--sdk_root={sdk}", "platforms;android-35", "build-tools;35.0.0", "build-tools;34.0.0", "platform-tools"], check=True)
+subprocess.run([str(tool), f"--sdk_root={sdk}", "platforms;android-35", "build-tools;35.0.0", "ndk;27.0.12077973", "platform-tools"], check=True)

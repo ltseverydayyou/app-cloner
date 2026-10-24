@@ -18,11 +18,14 @@ import java.util.List;
 
 final class Apps {
     static final class App {
-        String pkg, label, base;
+        String pkg, label, base, key, orig;
         String[] splits;
-        Drawable icon;
+        Drawable icon, raw;
         UserHandle user;
         boolean cloned;
+        int virt=-1, num=1, color, style;
+        long created;
+        boolean badge, fav;
     }
     static Drawable small(Context ctx, Drawable image) {
         int size = Math.round(48 * ctx.getResources().getDisplayMetrics().density);
@@ -35,7 +38,7 @@ final class Apps {
     static List<App> clones(Context ctx) {
         List<App> list = new ArrayList<>();
         UserHandle user = Profile.inside(ctx) ? Process.myUserHandle() : Profile.other(ctx);
-        if (user == null) return list;
+        if (user == null) return finish(ctx,list);
         LauncherApps launch = ctx.getSystemService(LauncherApps.class);
         HashSet<String> seen = new HashSet<>();
         for (LauncherActivityInfo info : launch.getActivityList(null, user)) {
@@ -51,7 +54,13 @@ final class Apps {
             app.icon = small(ctx, info.getBadgedIcon(0));
             list.add(app);
         }
-        list.sort(Comparator.comparing(a -> a.label.toLowerCase(java.util.Locale.ROOT)));
+        return finish(ctx,list);
+    }
+    static List<App> finish(Context ctx,List<App> list) {
+        list.addAll(Sandbox.list(ctx));
+        for (App app : list) Look.apply(ctx,app);
+        boolean newest=ctx.getSharedPreferences("cloner",0).getBoolean("newest",false);
+        list.sort((a,b) -> a.fav != b.fav ? (a.fav?-1:1) : newest ? Long.compare(b.created,a.created) : a.label.compareToIgnoreCase(b.label));
         return list;
     }
     static List<App> available(Context ctx) {

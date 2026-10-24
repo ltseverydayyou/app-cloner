@@ -17,7 +17,11 @@ final class Profile {
     static final String ADD = "com.vyperia.appcloner.ADD_CLONE";
     static DevicePolicyManager dpm(Context ctx) { return ctx.getSystemService(DevicePolicyManager.class); }
     static ComponentName admin(Context ctx) { return new ComponentName(ctx, Admin.class); }
-    static boolean inside(Context ctx) { return ctx.getSystemService(UserManager.class).isManagedProfile(); }
+    static boolean inside(Context ctx) {
+        if (Build.VERSION.SDK_INT >= 30) return ctx.getSystemService(UserManager.class).isManagedProfile();
+        DevicePolicyManager mgr=dpm(ctx);
+        return mgr.isProfileOwnerApp(ctx.getPackageName()) && mgr.isManagedProfile(admin(ctx));
+    }
     static boolean owner(Context ctx) { return dpm(ctx).isProfileOwnerApp(ctx.getPackageName()) && inside(ctx); }
     static UserHandle other(Context ctx) {
         for (UserHandle user : ctx.getSystemService(CrossProfileApps.class).getTargetUserProfiles()) return user;
