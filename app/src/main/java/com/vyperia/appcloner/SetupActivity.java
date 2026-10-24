@@ -1,1 +1,21 @@
-cGFja2FnZSBjb20udnlwZXJpYS5hcHBjbG9uZXI7CgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHk7CmltcG9ydCBhbmRyb2lkLmFwcC5hZG1pbi5EZXZpY2VQb2xpY3lNYW5hZ2VyOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudDsKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlOwoKcHVibGljIGNsYXNzIFNldHVwQWN0aXZpdHkgZXh0ZW5kcyBBY3Rpdml0eSB7CiAgICBAT3ZlcnJpZGUgcHVibGljIHZvaWQgb25DcmVhdGUoQnVuZGxlIHN0YXRlKSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoc3RhdGUpOwogICAgICAgIGlmIChEZXZpY2VQb2xpY3lNYW5hZ2VyLkFDVElPTl9HRVRfUFJPVklTSU9OSU5HX01PREUuZXF1YWxzKGdldEludGVudCgpLmdldEFjdGlvbigpKSkgewogICAgICAgICAgICBJbnRlbnQgcmVzdWx0ID0gbmV3IEludGVudCgpOwogICAgICAgICAgICByZXN1bHQucHV0RXh0cmEoRGV2aWNlUG9saWN5TWFuYWdlci5FWFRSQV9QUk9WSVNJT05JTkdfTU9ERSwgRGV2aWNlUG9saWN5TWFuYWdlci5QUk9WSVNJT05JTkdfTU9ERV9NQU5BR0VEX1BST0ZJTEUpOwogICAgICAgICAgICBzZXRSZXN1bHQoUkVTVUxUX09LLCByZXN1bHQpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIFByb2ZpbGUuY29uZmlndXJlKHRoaXMpOwogICAgICAgICAgICBzZXRSZXN1bHQoUkVTVUxUX09LKTsKICAgICAgICB9CiAgICAgICAgZmluaXNoKCk7CiAgICB9Cn0K
+package com.vyperia.appcloner;
+
+import android.app.Activity;
+import android.app.admin.DevicePolicyManager;
+import android.content.Intent;
+import android.os.Bundle;
+
+public class SetupActivity extends Activity {
+    @Override public void onCreate(Bundle state) {
+        super.onCreate(state);
+        if (DevicePolicyManager.ACTION_GET_PROVISIONING_MODE.equals(getIntent().getAction())) {
+            Intent result = new Intent();
+            result.putExtra(DevicePolicyManager.EXTRA_PROVISIONING_MODE, DevicePolicyManager.PROVISIONING_MODE_MANAGED_PROFILE);
+            setResult(RESULT_OK, result);
+        } else {
+            Profile.configure(this);
+            setResult(RESULT_OK);
+        }
+        finish();
+    }
+}

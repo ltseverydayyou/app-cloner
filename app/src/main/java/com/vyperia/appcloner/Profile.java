@@ -1,1 +1,60 @@
-cGFja2FnZSBjb20udnlwZXJpYS5hcHBjbG9uZXI7CgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHk7CmltcG9ydCBhbmRyb2lkLmFwcC5hZG1pbi5EZXZpY2VQb2xpY3lNYW5hZ2VyOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbXBvbmVudE5hbWU7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50RmlsdGVyOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLkNyb3NzUHJvZmlsZUFwcHM7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucG0uUGFja2FnZU1hbmFnZXI7CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkOwppbXBvcnQgYW5kcm9pZC5vcy5Vc2VySGFuZGxlOwppbXBvcnQgYW5kcm9pZC5vcy5Vc2VyTWFuYWdlcjsKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9uczsKCmZpbmFsIGNsYXNzIFByb2ZpbGUgewogICAgc3RhdGljIGZpbmFsIFN0cmluZyBBREQgPSAiY29tLnZ5cGVyaWEuYXBwY2xvbmVyLkFERF9DTE9ORSI7CiAgICBzdGF0aWMgRGV2aWNlUG9saWN5TWFuYWdlciBkcG0oQ29udGV4dCBjdHgpIHsgcmV0dXJuIGN0eC5nZXRTeXN0ZW1TZXJ2aWNlKERldmljZVBvbGljeU1hbmFnZXIuY2xhc3MpOyB9CiAgICBzdGF0aWMgQ29tcG9uZW50TmFtZSBhZG1pbihDb250ZXh0IGN0eCkgeyByZXR1cm4gbmV3IENvbXBvbmVudE5hbWUoY3R4LCBBZG1pbi5jbGFzcyk7IH0KICAgIHN0YXRpYyBib29sZWFuIGluc2lkZShDb250ZXh0IGN0eCkgeyByZXR1cm4gY3R4LmdldFN5c3RlbVNlcnZpY2UoVXNlck1hbmFnZXIuY2xhc3MpLmlzTWFuYWdlZFByb2ZpbGUoKTsgfQogICAgc3RhdGljIGJvb2xlYW4gb3duZXIoQ29udGV4dCBjdHgpIHsgcmV0dXJuIGRwbShjdHgpLmlzUHJvZmlsZU93bmVyQXBwKGN0eC5nZXRQYWNrYWdlTmFtZSgpKSAmJiBpbnNpZGUoY3R4KTsgfQogICAgc3RhdGljIFVzZXJIYW5kbGUgb3RoZXIoQ29udGV4dCBjdHgpIHsKICAgICAgICBmb3IgKFVzZXJIYW5kbGUgdXNlciA6IGN0eC5nZXRTeXN0ZW1TZXJ2aWNlKENyb3NzUHJvZmlsZUFwcHMuY2xhc3MpLmdldFRhcmdldFVzZXJQcm9maWxlcygpKSByZXR1cm4gdXNlcjsKICAgICAgICByZXR1cm4gbnVsbDsKICAgIH0KICAgIHN0YXRpYyB2b2lkIHJlZnJlc2goQ29udGV4dCBjdHgpIHsKICAgICAgICBjdHguZ2V0UGFja2FnZU1hbmFnZXIoKS5zZXRDb21wb25lbnRFbmFibGVkU2V0dGluZyhuZXcgQ29tcG9uZW50TmFtZShjdHgsIENsb25lQWN0aXZpdHkuY2xhc3MpLAogICAgICAgICAgICBvd25lcihjdHgpID8gUGFja2FnZU1hbmFnZXIuQ09NUE9ORU5UX0VOQUJMRURfU1RBVEVfRU5BQkxFRCA6IFBhY2thZ2VNYW5hZ2VyLkNPTVBPTkVOVF9FTkFCTEVEX1NUQVRFX0RJU0FCTEVELAogICAgICAgICAgICBQYWNrYWdlTWFuYWdlci5ET05UX0tJTExfQVBQKTsKICAgIH0KICAgIHN0YXRpYyB2b2lkIGNvbmZpZ3VyZShDb250ZXh0IGN0eCkgewogICAgICAgIGlmICghb3duZXIoY3R4KSkgcmV0dXJuOwogICAgICAgIERldmljZVBvbGljeU1hbmFnZXIgbWdyID0gZHBtKGN0eCk7CiAgICAgICAgQ29tcG9uZW50TmFtZSBhZG0gPSBhZG1pbihjdHgpOwogICAgICAgIG1nci5zZXRQcm9maWxlTmFtZShhZG0sICJBcHAgQ2xvbmVyIik7CiAgICAgICAgbWdyLmNsZWFyVXNlclJlc3RyaWN0aW9uKGFkbSwgVXNlck1hbmFnZXIuRElTQUxMT1dfSU5TVEFMTF9BUFBTKTsKICAgICAgICBtZ3IuY2xlYXJVc2VyUmVzdHJpY3Rpb24oYWRtLCBVc2VyTWFuYWdlci5ESVNBTExPV19JTlNUQUxMX1VOS05PV05fU09VUkNFUyk7CiAgICAgICAgbWdyLmNsZWFyQ3Jvc3NQcm9maWxlSW50ZW50RmlsdGVycyhhZG0pOwogICAgICAgIEludGVudEZpbHRlciBmaWx0ZXIgPSBuZXcgSW50ZW50RmlsdGVyKEFERCk7CiAgICAgICAgZmlsdGVyLmFkZENhdGVnb3J5KEludGVudC5DQVRFR09SWV9ERUZBVUxUKTsKICAgICAgICBtZ3IuYWRkQ3Jvc3NQcm9maWxlSW50ZW50RmlsdGVyKGFkbSwgZmlsdGVyLCBEZXZpY2VQb2xpY3lNYW5hZ2VyLkZMQUdfTUFOQUdFRF9DQU5fQUNDRVNTX1BBUkVOVCk7CiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSAzMCkgbWdyLnNldENyb3NzUHJvZmlsZVBhY2thZ2VzKGFkbSwgQ29sbGVjdGlvbnMuc2luZ2xldG9uKGN0eC5nZXRQYWNrYWdlTmFtZSgpKSk7CiAgICAgICAgbWdyLnNldFByb2ZpbGVFbmFibGVkKGFkbSk7CiAgICAgICAgcmVmcmVzaChjdHgpOwogICAgfQogICAgc3RhdGljIHZvaWQgc2V0dXAoQWN0aXZpdHkgYWN0KSB7CiAgICAgICAgaWYgKGluc2lkZShhY3QpKSB0aHJvdyBuZXcgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJPcGVuIEFwcCBDbG9uZXIgaW4geW91ciBwZXJzb25hbCBhcHBzIGZpcnN0LiIpOwogICAgICAgIGlmICghZHBtKGFjdCkuaXNQcm92aXNpb25pbmdBbGxvd2VkKERldmljZVBvbGljeU1hbmFnZXIuQUNUSU9OX1BST1ZJU0lPTl9NQU5BR0VEX1BST0ZJTEUpKQogICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJBbmRyb2lkIGNhbm5vdCBhZGQgYSBjbG9uZSBzcGFjZS4gQSB3b3JrIHByb2ZpbGUgbWF5IGFscmVhZHkgZXhpc3QsIG9yIHlvdXIgcGhvbmUgbWF5IGJsb2NrIHNldHVwLiIpOwogICAgICAgIEludGVudCBpbnRlbnQgPSBuZXcgSW50ZW50KERldmljZVBvbGljeU1hbmFnZXIuQUNUSU9OX1BST1ZJU0lPTl9NQU5BR0VEX1BST0ZJTEUpOwogICAgICAgIGludGVudC5wdXRFeHRyYShEZXZpY2VQb2xpY3lNYW5hZ2VyLkVYVFJBX1BST1ZJU0lPTklOR19ERVZJQ0VfQURNSU5fQ09NUE9ORU5UX05BTUUsIGFkbWluKGFjdCkpOwogICAgICAgIGludGVudC5wdXRFeHRyYShEZXZpY2VQb2xpY3lNYW5hZ2VyLkVYVFJBX1BST1ZJU0lPTklOR19TS0lQX0VOQ1JZUFRJT04sIGZhbHNlKTsKICAgICAgICBhY3Quc3RhcnRBY3Rpdml0eUZvclJlc3VsdChpbnRlbnQsIDEwKTsKICAgIH0KICAgIHN0YXRpYyB2b2lkIG9wZW4oQWN0aXZpdHkgYWN0KSB7CiAgICAgICAgVXNlckhhbmRsZSB1c2VyID0gb3RoZXIoYWN0KTsKICAgICAgICBpZiAodXNlciA9PSBudWxsKSB0aHJvdyBuZXcgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJTZXQgdXAgdGhlIGNsb25lIHNwYWNlIGZpcnN0LiBJZiBpdCBpcyBwYXVzZWQsIHR1cm4gb24gV29yayBhcHBzIGluIEFuZHJvaWQgc2V0dGluZ3MuIik7CiAgICAgICAgYWN0LmdldFN5c3RlbVNlcnZpY2UoQ3Jvc3NQcm9maWxlQXBwcy5jbGFzcykuc3RhcnRNYWluQWN0aXZpdHkobmV3IENvbXBvbmVudE5hbWUoYWN0LCBNYWluQWN0aXZpdHkuY2xhc3MpLCB1c2VyKTsKICAgIH0KfQo=
+package com.vyperia.appcloner;
+
+import android.app.Activity;
+import android.app.admin.DevicePolicyManager;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.content.pm.CrossProfileApps;
+import android.content.pm.PackageManager;
+import android.os.Build;
+import android.os.UserHandle;
+import android.os.UserManager;
+import java.util.Collections;
+
+final class Profile {
+    static final String ADD = "com.vyperia.appcloner.ADD_CLONE";
+    static DevicePolicyManager dpm(Context ctx) { return ctx.getSystemService(DevicePolicyManager.class); }
+    static ComponentName admin(Context ctx) { return new ComponentName(ctx, Admin.class); }
+    static boolean inside(Context ctx) { return ctx.getSystemService(UserManager.class).isManagedProfile(); }
+    static boolean owner(Context ctx) { return dpm(ctx).isProfileOwnerApp(ctx.getPackageName()) && inside(ctx); }
+    static UserHandle other(Context ctx) {
+        for (UserHandle user : ctx.getSystemService(CrossProfileApps.class).getTargetUserProfiles()) return user;
+        return null;
+    }
+    static void refresh(Context ctx) {
+        ctx.getPackageManager().setComponentEnabledSetting(new ComponentName(ctx, CloneActivity.class),
+            owner(ctx) ? PackageManager.COMPONENT_ENABLED_STATE_ENABLED : PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+            PackageManager.DONT_KILL_APP);
+    }
+    static void configure(Context ctx) {
+        if (!owner(ctx)) return;
+        DevicePolicyManager mgr = dpm(ctx);
+        ComponentName adm = admin(ctx);
+        mgr.setProfileName(adm, "App Cloner");
+        mgr.clearUserRestriction(adm, UserManager.DISALLOW_INSTALL_APPS);
+        mgr.clearUserRestriction(adm, UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES);
+        mgr.clearCrossProfileIntentFilters(adm);
+        IntentFilter filter = new IntentFilter(ADD);
+        filter.addCategory(Intent.CATEGORY_DEFAULT);
+        mgr.addCrossProfileIntentFilter(adm, filter, DevicePolicyManager.FLAG_MANAGED_CAN_ACCESS_PARENT);
+        if (Build.VERSION.SDK_INT >= 30) mgr.setCrossProfilePackages(adm, Collections.singleton(ctx.getPackageName()));
+        mgr.setProfileEnabled(adm);
+        refresh(ctx);
+    }
+    static void setup(Activity act) {
+        if (inside(act)) throw new IllegalStateException("Open App Cloner in your personal apps first.");
+        if (!dpm(act).isProvisioningAllowed(DevicePolicyManager.ACTION_PROVISION_MANAGED_PROFILE))
+            throw new IllegalStateException("Android cannot add a clone space. A work profile may already exist, or your phone may block setup.");
+        Intent intent = new Intent(DevicePolicyManager.ACTION_PROVISION_MANAGED_PROFILE);
+        intent.putExtra(DevicePolicyManager.EXTRA_PROVISIONING_DEVICE_ADMIN_COMPONENT_NAME, admin(act));
+        intent.putExtra(DevicePolicyManager.EXTRA_PROVISIONING_SKIP_ENCRYPTION, false);
+        act.startActivityForResult(intent, 10);
+    }
+    static void open(Activity act) {
+        UserHandle user = other(act);
+        if (user == null) throw new IllegalStateException("Set up the clone space first. If it is paused, turn on Work apps in Android settings.");
+        act.getSystemService(CrossProfileApps.class).startMainActivity(new ComponentName(act, MainActivity.class), user);
+    }
+}

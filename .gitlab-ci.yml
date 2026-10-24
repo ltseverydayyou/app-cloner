@@ -1,1 +1,20 @@
-aW1hZ2U6IGVjbGlwc2UtdGVtdXJpbjoxNy1qZGstamFtbXkKc3RhZ2VzOiBbYnVpbGRdCnZhcmlhYmxlczoKICBBTkRST0lEX0hPTUU6IC9vcHQvYW5kcm9pZC1zZGsKICBHUkFETEVfVVNFUl9IT01FOiAkQ0lfUFJPSkVDVF9ESVIvLmdyYWRsZQpjYWNoZToKICBrZXk6IGFwcC1jbG9uZXItZ3JhZGxlCiAgcGF0aHM6IFsuZ3JhZGxlL2NhY2hlcy8sIC5ncmFkbGUvd3JhcHBlci9dCmJ1aWxkOgogIHN0YWdlOiBidWlsZAogIHRhZ3M6IFtzYWFzLWxpbnV4LXNtYWxsLWFtZDY0XQogIGJlZm9yZV9zY3JpcHQ6CiAgICAtIGFwdC1nZXQgdXBkYXRlIC1xcSAmJiBhcHQtZ2V0IGluc3RhbGwgLXkgLXFxIHB5dGhvbjMgdW56aXAKICAgIC0gcHl0aG9uMyBzY3JpcHRzL3NldHVwLXNkay5weQogICAgLSBjaG1vZCAreCBncmFkbGV3CiAgc2NyaXB0OgogICAgLSAuL2dyYWRsZXcgLS1uby1kYWVtb24gLS1tYXgtd29ya2Vycz0yIDphcHA6bGludERlYnVnIDphcHA6YXNzZW1ibGVEZWJ1ZwogIGFydGlmYWN0czoKICAgIHBhdGhzOiBbYXBwL2J1aWxkL291dHB1dHMvYXBrL2RlYnVnLywgYXBwL2J1aWxkL3JlcG9ydHMvXQogICAgZXhwaXJlX2luOiAxNCBkYXlzCg==
+image: eclipse-temurin:17-jdk-jammy
+stages: [build]
+variables:
+  ANDROID_HOME: /opt/android-sdk
+  GRADLE_USER_HOME: $CI_PROJECT_DIR/.gradle
+cache:
+  key: app-cloner-gradle
+  paths: [.gradle/caches/, .gradle/wrapper/]
+build:
+  stage: build
+  tags: [saas-linux-small-amd64]
+  before_script:
+    - apt-get update -qq && apt-get install -y -qq python3 unzip
+    - python3 scripts/setup-sdk.py
+    - chmod +x gradlew
+  script:
+    - ./gradlew --no-daemon --max-workers=2 :app:lintDebug :app:assembleDebug
+  artifacts:
+    paths: [app/build/outputs/apk/debug/, app/build/reports/]
+    expire_in: 14 days

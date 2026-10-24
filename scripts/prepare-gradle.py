@@ -1,1 +1,15 @@
-aW1wb3J0IGhhc2hsaWIKaW1wb3J0IHBhdGhsaWIKaW1wb3J0IHVybGxpYi5yZXF1ZXN0Cgpyb290ID0gcGF0aGxpYi5QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQp0YXJnZXQgPSByb290IC8gImdyYWRsZS93cmFwcGVyL2dyYWRsZS13cmFwcGVyLmphciIKZGlnZXN0ID0gIjQ5ODQ5NTEyMGEwM2I5YTZhYjVkMTU1ZjVkZTNjOGYwZDk4NmE0NDkxNTM3MDJmYjgwZmM4MGUxMzQ0ODRmMTciCmlmIG5vdCB0YXJnZXQuaXNfZmlsZSgpIG9yIGhhc2hsaWIuc2hhMjU2KHRhcmdldC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpICE9IGRpZ2VzdDoKICAgIHVybCA9ICJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vZ3JhZGxlL2dyYWRsZS92OC45LjAvZ3JhZGxlL3dyYXBwZXIvZ3JhZGxlLXdyYXBwZXIuamFyIgogICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHVybCwgdGltZW91dD0zMCkgYXMgcmVzcG9uc2U6CiAgICAgICAgZGF0YSA9IHJlc3BvbnNlLnJlYWQoMTAwMDAwKQogICAgaWYgaGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCkgIT0gZGlnZXN0OgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoIkdyYWRsZSB3cmFwcGVyIFNIQS0yNTYgbWlzbWF0Y2giKQogICAgdGFyZ2V0LnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICB0YXJnZXQud3JpdGVfYnl0ZXMoZGF0YSkK
+import hashlib
+import pathlib
+import urllib.request
+
+root = pathlib.Path(__file__).resolve().parents[1]
+target = root / "gradle/wrapper/gradle-wrapper.jar"
+digest = "498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17"
+if not target.is_file() or hashlib.sha256(target.read_bytes()).hexdigest() != digest:
+    url = "https://raw.githubusercontent.com/gradle/gradle/v8.9.0/gradle/wrapper/gradle-wrapper.jar"
+    with urllib.request.urlopen(url, timeout=30) as response:
+        data = response.read(100000)
+    if hashlib.sha256(data).hexdigest() != digest:
+        raise SystemExit("Gradle wrapper SHA-256 mismatch")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(data)

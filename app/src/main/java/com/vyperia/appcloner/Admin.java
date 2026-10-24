@@ -1,1 +1,11 @@
-cGFja2FnZSBjb20udnlwZXJpYS5hcHBjbG9uZXI7CgppbXBvcnQgYW5kcm9pZC5hcHAuYWRtaW4uRGV2aWNlQWRtaW5SZWNlaXZlcjsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudDsKCnB1YmxpYyBjbGFzcyBBZG1pbiBleHRlbmRzIERldmljZUFkbWluUmVjZWl2ZXIgewogICAgQE92ZXJyaWRlIHB1YmxpYyB2b2lkIG9uUHJvZmlsZVByb3Zpc2lvbmluZ0NvbXBsZXRlKENvbnRleHQgY3R4LCBJbnRlbnQgaW50ZW50KSB7CiAgICAgICAgUHJvZmlsZS5jb25maWd1cmUoY3R4KTsKICAgIH0KfQo=
+package com.vyperia.appcloner;
+
+import android.app.admin.DeviceAdminReceiver;
+import android.content.Context;
+import android.content.Intent;
+
+public class Admin extends DeviceAdminReceiver {
+    @Override public void onProfileProvisioningComplete(Context ctx, Intent intent) {
+        Profile.configure(ctx);
+    }
+}

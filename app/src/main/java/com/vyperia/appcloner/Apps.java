@@ -1,1 +1,81 @@
-cGFja2FnZSBjb20udnlwZXJpYS5hcHBjbG9uZXI7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucG0uQXBwbGljYXRpb25JbmZvOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLkxhdW5jaGVyQWN0aXZpdHlJbmZvOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLkxhdW5jaGVyQXBwczsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlTWFuYWdlcjsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwOwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXM7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkJpdG1hcERyYXdhYmxlOwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZTsKaW1wb3J0IGFuZHJvaWQub3MuUHJvY2VzczsKaW1wb3J0IGFuZHJvaWQub3MuVXNlckhhbmRsZTsKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuQ29tcGFyYXRvcjsKaW1wb3J0IGphdmEudXRpbC5IYXNoU2V0OwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CgpmaW5hbCBjbGFzcyBBcHBzIHsKICAgIHN0YXRpYyBmaW5hbCBjbGFzcyBBcHAgewogICAgICAgIFN0cmluZyBwa2csIGxhYmVsLCBiYXNlOwogICAgICAgIFN0cmluZ1tdIHNwbGl0czsKICAgICAgICBEcmF3YWJsZSBpY29uOwogICAgICAgIFVzZXJIYW5kbGUgdXNlcjsKICAgICAgICBib29sZWFuIGNsb25lZDsKICAgIH0KICAgIHN0YXRpYyBEcmF3YWJsZSBzbWFsbChDb250ZXh0IGN0eCwgRHJhd2FibGUgaW1hZ2UpIHsKICAgICAgICBpbnQgc2l6ZSA9IE1hdGgucm91bmQoNDggKiBjdHguZ2V0UmVzb3VyY2VzKCkuZ2V0RGlzcGxheU1ldHJpY3MoKS5kZW5zaXR5KTsKICAgICAgICBCaXRtYXAgYm1wID0gQml0bWFwLmNyZWF0ZUJpdG1hcChzaXplLCBzaXplLCBCaXRtYXAuQ29uZmlnLkFSR0JfODg4OCk7CiAgICAgICAgQ2FudmFzIGN2cyA9IG5ldyBDYW52YXMoYm1wKTsKICAgICAgICBpbWFnZS5zZXRCb3VuZHMoMCwgMCwgc2l6ZSwgc2l6ZSk7CiAgICAgICAgaW1hZ2UuZHJhdyhjdnMpOwogICAgICAgIHJldHVybiBuZXcgQml0bWFwRHJhd2FibGUoY3R4LmdldFJlc291cmNlcygpLCBibXApOwogICAgfQogICAgc3RhdGljIExpc3Q8QXBwPiBjbG9uZXMoQ29udGV4dCBjdHgpIHsKICAgICAgICBMaXN0PEFwcD4gbGlzdCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIFVzZXJIYW5kbGUgdXNlciA9IFByb2ZpbGUuaW5zaWRlKGN0eCkgPyBQcm9jZXNzLm15VXNlckhhbmRsZSgpIDogUHJvZmlsZS5vdGhlcihjdHgpOwogICAgICAgIGlmICh1c2VyID09IG51bGwpIHJldHVybiBsaXN0OwogICAgICAgIExhdW5jaGVyQXBwcyBsYXVuY2ggPSBjdHguZ2V0U3lzdGVtU2VydmljZShMYXVuY2hlckFwcHMuY2xhc3MpOwogICAgICAgIEhhc2hTZXQ8U3RyaW5nPiBzZWVuID0gbmV3IEhhc2hTZXQ8PigpOwogICAgICAgIGZvciAoTGF1bmNoZXJBY3Rpdml0eUluZm8gaW5mbyA6IGxhdW5jaC5nZXRBY3Rpdml0eUxpc3QobnVsbCwgdXNlcikpIHsKICAgICAgICAgICAgaWYgKFRocmVhZC5jdXJyZW50VGhyZWFkKCkuaXNJbnRlcnJ1cHRlZCgpKSByZXR1cm4gbGlzdDsKICAgICAgICAgICAgU3RyaW5nIHBrZyA9IGluZm8uZ2V0Q29tcG9uZW50TmFtZSgpLmdldFBhY2thZ2VOYW1lKCk7CiAgICAgICAgICAgIGlmIChwa2cuZXF1YWxzKGN0eC5nZXRQYWNrYWdlTmFtZSgpKSB8fCAhc2Vlbi5hZGQocGtnKSkgY29udGludWU7CiAgICAgICAgICAgIGlmICgoaW5mby5nZXRBcHBsaWNhdGlvbkluZm8oKS5mbGFncyAmIEFwcGxpY2F0aW9uSW5mby5GTEFHX1NZU1RFTSkgIT0gMCAmJiAhY3R4LmdldFNoYXJlZFByZWZlcmVuY2VzKCJjbG9uZXIiLCAwKS5nZXRCb29sZWFuKCJzeXN0ZW0iLCBmYWxzZSkpIGNvbnRpbnVlOwogICAgICAgICAgICBBcHAgYXBwID0gbmV3IEFwcCgpOwogICAgICAgICAgICBhcHAucGtnID0gcGtnOwogICAgICAgICAgICBhcHAubGFiZWwgPSBpbmZvLmdldExhYmVsKCkudG9TdHJpbmcoKTsKICAgICAgICAgICAgYXBwLnVzZXIgPSB1c2VyOwogICAgICAgICAgICBhcHAuY2xvbmVkID0gdHJ1ZTsKICAgICAgICAgICAgYXBwLmljb24gPSBzbWFsbChjdHgsIGluZm8uZ2V0QmFkZ2VkSWNvbigwKSk7CiAgICAgICAgICAgIGxpc3QuYWRkKGFwcCk7CiAgICAgICAgfQogICAgICAgIGxpc3Quc29ydChDb21wYXJhdG9yLmNvbXBhcmluZyhhIC0+IGEubGFiZWwudG9Mb3dlckNhc2UoamF2YS51dGlsLkxvY2FsZS5ST09UKSkpOwogICAgICAgIHJldHVybiBsaXN0OwogICAgfQogICAgc3RhdGljIExpc3Q8QXBwPiBhdmFpbGFibGUoQ29udGV4dCBjdHgpIHsKICAgICAgICBQYWNrYWdlTWFuYWdlciBwbSA9IGN0eC5nZXRQYWNrYWdlTWFuYWdlcigpOwogICAgICAgIExpc3Q8QXBwPiBsaXN0ID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgSGFzaFNldDxTdHJpbmc+IHJlYWR5ID0gbmV3IEhhc2hTZXQ8PigpOwogICAgICAgIGZvciAoQXBwIGFwcCA6IGNsb25lcyhjdHgpKSByZWFkeS5hZGQoYXBwLnBrZyk7CiAgICAgICAgYm9vbGVhbiB3b3JrID0gUHJvZmlsZS5pbnNpZGUoY3R4KTsKICAgICAgICBib29sZWFuIHN5c3RlbSA9IGN0eC5nZXRTaGFyZWRQcmVmZXJlbmNlcygiY2xvbmVyIiwgMCkuZ2V0Qm9vbGVhbigic3lzdGVtIiwgZmFsc2UpOwogICAgICAgIGZvciAoQXBwbGljYXRpb25JbmZvIGluZm8gOiBwbS5nZXRJbnN0YWxsZWRBcHBsaWNhdGlvbnMod29yayA/IFBhY2thZ2VNYW5hZ2VyLk1BVENIX1VOSU5TVEFMTEVEX1BBQ0tBR0VTIDogMCkpIHsKICAgICAgICAgICAgaWYgKFRocmVhZC5jdXJyZW50VGhyZWFkKCkuaXNJbnRlcnJ1cHRlZCgpKSByZXR1cm4gbGlzdDsKICAgICAgICAgICAgaWYgKGluZm8ucGFja2FnZU5hbWUuZXF1YWxzKGN0eC5nZXRQYWNrYWdlTmFtZSgpKSB8fCBpbmZvLnNvdXJjZURpciA9PSBudWxsKSBjb250aW51ZTsKICAgICAgICAgICAgaWYgKCFzeXN0ZW0gJiYgKGluZm8uZmxhZ3MgJiBBcHBsaWNhdGlvbkluZm8uRkxBR19TWVNURU0pICE9IDApIGNvbnRpbnVlOwogICAgICAgICAgICBpZiAoIXdvcmsgJiYgcG0uZ2V0TGF1bmNoSW50ZW50Rm9yUGFja2FnZShpbmZvLnBhY2thZ2VOYW1lKSA9PSBudWxsKSBjb250aW51ZTsKICAgICAgICAgICAgQXBwIGFwcCA9IG5ldyBBcHAoKTsKICAgICAgICAgICAgYXBwLnBrZyA9IGluZm8ucGFja2FnZU5hbWU7CiAgICAgICAgICAgIGFwcC5sYWJlbCA9IGluZm8ubG9hZExhYmVsKHBtKS50b1N0cmluZygpOwogICAgICAgICAgICBhcHAuYmFzZSA9IGluZm8uc291cmNlRGlyOwogICAgICAgICAgICBhcHAuc3BsaXRzID0gaW5mby5zcGxpdFNvdXJjZURpcnM7CiAgICAgICAgICAgIGFwcC5pY29uID0gc21hbGwoY3R4LCBpbmZvLmxvYWRJY29uKHBtKSk7CiAgICAgICAgICAgIGFwcC5jbG9uZWQgPSByZWFkeS5jb250YWlucyhhcHAucGtnKTsKICAgICAgICAgICAgbGlzdC5hZGQoYXBwKTsKICAgICAgICB9CiAgICAgICAgbGlzdC5zb3J0KENvbXBhcmF0b3IuY29tcGFyaW5nKGEgLT4gYS5sYWJlbC50b0xvd2VyQ2FzZShqYXZhLnV0aWwuTG9jYWxlLlJPT1QpKSk7CiAgICAgICAgcmV0dXJuIGxpc3Q7CiAgICB9Cn0K
+package com.vyperia.appcloner;
+
+import android.content.Context;
+import android.content.pm.ApplicationInfo;
+import android.content.pm.LauncherActivityInfo;
+import android.content.pm.LauncherApps;
+import android.content.pm.PackageManager;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.drawable.BitmapDrawable;
+import android.graphics.drawable.Drawable;
+import android.os.Process;
+import android.os.UserHandle;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.HashSet;
+import java.util.List;
+
+final class Apps {
+    static final class App {
+        String pkg, label, base;
+        String[] splits;
+        Drawable icon;
+        UserHandle user;
+        boolean cloned;
+    }
+    static Drawable small(Context ctx, Drawable image) {
+        int size = Math.round(48 * ctx.getResources().getDisplayMetrics().density);
+        Bitmap bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
+        Canvas cvs = new Canvas(bmp);
+        image.setBounds(0, 0, size, size);
+        image.draw(cvs);
+        return new BitmapDrawable(ctx.getResources(), bmp);
+    }
+    static List<App> clones(Context ctx) {
+        List<App> list = new ArrayList<>();
+        UserHandle user = Profile.inside(ctx) ? Process.myUserHandle() : Profile.other(ctx);
+        if (user == null) return list;
+        LauncherApps launch = ctx.getSystemService(LauncherApps.class);
+        HashSet<String> seen = new HashSet<>();
+        for (LauncherActivityInfo info : launch.getActivityList(null, user)) {
+            if (Thread.currentThread().isInterrupted()) return list;
+            String pkg = info.getComponentName().getPackageName();
+            if (pkg.equals(ctx.getPackageName()) || !seen.add(pkg)) continue;
+            if ((info.getApplicationInfo().flags & ApplicationInfo.FLAG_SYSTEM) != 0 && !ctx.getSharedPreferences("cloner", 0).getBoolean("system", false)) continue;
+            App app = new App();
+            app.pkg = pkg;
+            app.label = info.getLabel().toString();
+            app.user = user;
+            app.cloned = true;
+            app.icon = small(ctx, info.getBadgedIcon(0));
+            list.add(app);
+        }
+        list.sort(Comparator.comparing(a -> a.label.toLowerCase(java.util.Locale.ROOT)));
+        return list;
+    }
+    static List<App> available(Context ctx) {
+        PackageManager pm = ctx.getPackageManager();
+        List<App> list = new ArrayList<>();
+        HashSet<String> ready = new HashSet<>();
+        for (App app : clones(ctx)) ready.add(app.pkg);
+        boolean work = Profile.inside(ctx);
+        boolean system = ctx.getSharedPreferences("cloner", 0).getBoolean("system", false);
+        for (ApplicationInfo info : pm.getInstalledApplications(work ? PackageManager.MATCH_UNINSTALLED_PACKAGES : 0)) {
+            if (Thread.currentThread().isInterrupted()) return list;
+            if (info.packageName.equals(ctx.getPackageName()) || info.sourceDir == null) continue;
+            if (!system && (info.flags & ApplicationInfo.FLAG_SYSTEM) != 0) continue;
+            if (!work && pm.getLaunchIntentForPackage(info.packageName) == null) continue;
+            App app = new App();
+            app.pkg = info.packageName;
+            app.label = info.loadLabel(pm).toString();
+            app.base = info.sourceDir;
+            app.splits = info.splitSourceDirs;
+            app.icon = small(ctx, info.loadIcon(pm));
+            app.cloned = ready.contains(app.pkg);
+            list.add(app);
+        }
+        list.sort(Comparator.comparing(a -> a.label.toLowerCase(java.util.Locale.ROOT)));
+        return list;
+    }
+}

@@ -1,1 +1,164 @@
-cGFja2FnZSBjb20udnlwZXJpYS5hcHBjbG9uZXI7CgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHk7CmltcG9ydCBhbmRyb2lkLmFwcC5BbGVydERpYWxvZzsKaW1wb3J0IGFuZHJvaWQuYXBwLlBlbmRpbmdJbnRlbnQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLkFwcGxpY2F0aW9uSW5mbzsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlSW5mbzsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlSW5zdGFsbGVyOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyOwppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGU7CmltcG9ydCBhbmRyb2lkLnZpZXcuR3Jhdml0eTsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkxpbmVhckxheW91dDsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlByb2dyZXNzQmFyOwppbXBvcnQgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXc7CmltcG9ydCBqYXZhLmlvLkZpbGU7CmltcG9ydCBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uT3V0cHV0U3RyZWFtOwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkV4ZWN1dG9yU2VydmljZTsKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkV4ZWN1dG9yczsKCnB1YmxpYyBjbGFzcyBDbG9uZUFjdGl2aXR5IGV4dGVuZHMgQWN0aXZpdHkgewogICAgcHJpdmF0ZSBzdGF0aWMgamF2YS5sYW5nLnJlZi5XZWFrUmVmZXJlbmNlPENsb25lQWN0aXZpdHk+IGFjdGl2ZSA9IG5ldyBqYXZhLmxhbmcucmVmLldlYWtSZWZlcmVuY2U8PihudWxsKTsKICAgIHByaXZhdGUgZmluYWwgRXhlY3V0b3JTZXJ2aWNlIGpvYnMgPSBFeGVjdXRvcnMubmV3U2luZ2xlVGhyZWFkRXhlY3V0b3IoKTsKICAgIHByaXZhdGUgU3RyaW5nIHBrZywgbGFiZWw7CiAgICBwcml2YXRlIEFycmF5TGlzdDxGaWxlPiBmaWxlczsKICAgIHByaXZhdGUgYm9vbGVhbiBidXN5OwoKICAgIEBPdmVycmlkZSBwdWJsaWMgdm9pZCBvbkNyZWF0ZShCdW5kbGUgc3RhdGUpIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzdGF0ZSk7CiAgICAgICAgYWN0aXZlID0gbmV3IGphdmEubGFuZy5yZWYuV2Vha1JlZmVyZW5jZTw+KHRoaXMpOwogICAgICAgIGlmICghUHJvZmlsZS5vd25lcih0aGlzKSkgeyBmYWlsKCJPcGVuIEFwcCBDbG9uZXIgaW4geW91ciBwZXJzb25hbCBhcHBzIGFuZCBzZXQgdXAgdGhlIGNsb25lIHNwYWNlIGZpcnN0LiIpOyByZXR1cm47IH0KICAgICAgICB0cnkgewogICAgICAgICAgICBwa2cgPSBnZXRJbnRlbnQoKS5nZXRTdHJpbmdFeHRyYSgicGtnIik7CiAgICAgICAgICAgIGlmIChwa2cgPT0gbnVsbCB8fCAhcGtnLm1hdGNoZXMoIltBLVphLXpdW0EtWmEtejAtOV9dKihcXC5bQS1aYS16MC05X10rKSsiKSB8fCBwa2cuZXF1YWxzKGdldFBhY2thZ2VOYW1lKCkpKSB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJDaG9vc2UgYSB2YWxpZCBhcHAuIik7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBBcHBsaWNhdGlvbkluZm8gaW5mbyA9IGdldFBhY2thZ2VNYW5hZ2VyKCkuZ2V0QXBwbGljYXRpb25JbmZvKHBrZywgMCk7CiAgICAgICAgICAgICAgICBpZiAoKGluZm8uZmxhZ3MgJiBBcHBsaWNhdGlvbkluZm8uRkxBR19JTlNUQUxMRUQpICE9IDApIHsKICAgICAgICAgICAgICAgICAgICBuZXcgQWxlcnREaWFsb2cuQnVpbGRlcih0aGlzKS5zZXRUaXRsZSgiQWxyZWFkeSBjbG9uZWQiKS5zZXRNZXNzYWdlKCJUaGlzIGFwcCBhbHJlYWR5IGhhcyBpdHMgb3duIGNvcHkuIEl0cyBzYXZlZCBsb2dpbiBhbmQgZGF0YSBoYXZlIGJlZW4ga2VwdC4iKQogICAgICAgICAgICAgICAgICAgICAgICAuc2V0UG9zaXRpdmVCdXR0b24oIk9wZW4iLCAoZCx3KSAtPiBvcGVuKCkpLnNldE5lZ2F0aXZlQnV0dG9uKCJDbG9zZSIsIChkLHcpIC0+IGZpbmlzaCgpKS5zZXRPbkNhbmNlbExpc3RlbmVyKGQgLT4gZmluaXNoKCkpLnNob3coKTsKICAgICAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gY2F0Y2ggKFBhY2thZ2VNYW5hZ2VyLk5hbWVOb3RGb3VuZEV4Y2VwdGlvbiBpZ25vcmVkKSB7IH0KICAgICAgICAgICAgZmlsZXMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICAgICAgZmlsZXMuYWRkKHZhbGlkKGdldEludGVudCgpLmdldFN0cmluZ0V4dHJhKCJiYXNlIikpKTsKICAgICAgICAgICAgU3RyaW5nW10gc3BsaXRzID0gZ2V0SW50ZW50KCkuZ2V0U3RyaW5nQXJyYXlFeHRyYSgic3BsaXRzIik7CiAgICAgICAgICAgIGlmIChzcGxpdHMgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgaWYgKHNwbGl0cy5sZW5ndGggPiAyNTYpIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIlRoaXMgYXBwIGhhcyB0b28gbWFueSBBUEsgcGFydHMuIik7CiAgICAgICAgICAgICAgICBmb3IgKFN0cmluZyBwYXRoIDogc3BsaXRzKSBmaWxlcy5hZGQodmFsaWQocGF0aCkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIFBhY2thZ2VJbmZvIHBhY2sgPSBnZXRQYWNrYWdlTWFuYWdlcigpLmdldFBhY2thZ2VBcmNoaXZlSW5mbyhmaWxlcy5nZXQoMCkuZ2V0UGF0aCgpLCAwKTsKICAgICAgICAgICAgaWYgKHBhY2sgPT0gbnVsbCB8fCAhcGtnLmVxdWFscyhwYWNrLnBhY2thZ2VOYW1lKSkgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiVGhlIGFwcCBjaGFuZ2VkLiBSZWZyZXNoIHRoZSBsaXN0IGFuZCB0cnkgYWdhaW4uIik7CiAgICAgICAgICAgIHBhY2suYXBwbGljYXRpb25JbmZvLnNvdXJjZURpciA9IGZpbGVzLmdldCgwKS5nZXRQYXRoKCk7CiAgICAgICAgICAgIHBhY2suYXBwbGljYXRpb25JbmZvLnB1YmxpY1NvdXJjZURpciA9IGZpbGVzLmdldCgwKS5nZXRQYXRoKCk7CiAgICAgICAgICAgIGxhYmVsID0gcGFjay5hcHBsaWNhdGlvbkluZm8ubG9hZExhYmVsKGdldFBhY2thZ2VNYW5hZ2VyKCkpLnRvU3RyaW5nKCk7CiAgICAgICAgICAgIG5ldyBBbGVydERpYWxvZy5CdWlsZGVyKHRoaXMpLnNldFRpdGxlKCJDbG9uZSAiICsgbGFiZWwgKyAiPyIpCiAgICAgICAgICAgICAgICAuc2V0TWVzc2FnZSgiVGhlIG5ldyBjb3B5IHN0YXJ0cyB3aXRoIGZyZXNoIGRhdGEsIHNvIHlvdSBjYW4gc2lnbiBpbiB3aXRoIGFub3RoZXIgYWNjb3VudC4gWW91ciBvcmlnaW5hbCBhcHAga2VlcHMgaXRzIGRhdGEuIikKICAgICAgICAgICAgICAgIC5zZXRQb3NpdGl2ZUJ1dHRvbigiQ2xvbmUiLCAoZCx3KSAtPiBpbnN0YWxsKCkpLnNldE5lZ2F0aXZlQnV0dG9uKCJDYW5jZWwiLCAoZCx3KSAtPiBmaW5pc2goKSkuc2V0T25DYW5jZWxMaXN0ZW5lcihkIC0+IGZpbmlzaCgpKS5zaG93KCk7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGVycikgeyBmYWlsKGVyci5nZXRNZXNzYWdlKCkpOyB9CiAgICB9CiAgICBwcml2YXRlIEZpbGUgdmFsaWQoU3RyaW5nIHBhdGgpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIGlmIChwYXRoID09IG51bGwpIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIlRoZSBhcHAncyBBUEsgY291bGQgbm90IGJlIGZvdW5kLiIpOwogICAgICAgIEZpbGUgZmlsZSA9IG5ldyBGaWxlKHBhdGgpLmdldENhbm9uaWNhbEZpbGUoKTsKICAgICAgICBTdHJpbmcgcmVhbCA9IGZpbGUuZ2V0UGF0aCgpOwogICAgICAgIGlmICghKHJlYWwuc3RhcnRzV2l0aCgiL2RhdGEvYXBwLyIpIHx8IHJlYWwuc3RhcnRzV2l0aCgiL3N5c3RlbS8iKSB8fCByZWFsLnN0YXJ0c1dpdGgoIi9wcm9kdWN0LyIpIHx8IHJlYWwuc3RhcnRzV2l0aCgiL3ZlbmRvci8iKSB8fCByZWFsLnN0YXJ0c1dpdGgoIi9zeXN0ZW1fZXh0LyIpKSB8fCAhcmVhbC5lbmRzV2l0aCgiLmFwayIpIHx8ICFmaWxlLmlzRmlsZSgpIHx8ICFmaWxlLmNhblJlYWQoKSkgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiQW5kcm9pZCBkaWQgbm90IGFsbG93IGFjY2VzcyB0byB0aGlzIGFwcCdzIEFQSy4gVXBkYXRlIHRoZSBvcmlnaW5hbCBhcHAsIHRoZW4gdHJ5IGFnYWluLiIpOwogICAgICAgIHJldHVybiBmaWxlOwogICAgfQogICAgcHJpdmF0ZSB2b2lkIGluc3RhbGwoKSB7CiAgICAgICAgYnVzeSA9IHRydWU7CiAgICAgICAgTGluZWFyTGF5b3V0IGJveCA9IG5ldyBMaW5lYXJMYXlvdXQodGhpcyk7CiAgICAgICAgYm94LnNldE9yaWVudGF0aW9uKExpbmVhckxheW91dC5WRVJUSUNBTCk7CiAgICAgICAgYm94LnNldEdyYXZpdHkoR3Jhdml0eS5DRU5URVIpOwogICAgICAgIGJveC5zZXRQYWRkaW5nKDQwLCA0MCwgNDAsIDQwKTsKICAgICAgICBib3guYWRkVmlldyhuZXcgUHJvZ3Jlc3NCYXIodGhpcykpOwogICAgICAgIFRleHRWaWV3IHRleHQgPSBuZXcgVGV4dFZpZXcodGhpcyk7CiAgICAgICAgdGV4dC5zZXRUZXh0KCJDbG9uaW5nICIgKyBsYWJlbCArICLigKZcbkxhcmdlIGFwcHMgY2FuIHRha2UgYSBtb21lbnQuIik7CiAgICAgICAgdGV4dC5zZXRHcmF2aXR5KEdyYXZpdHkuQ0VOVEVSKTsKICAgICAgICB0ZXh0LnNldFRleHRTaXplKDE4KTsKICAgICAgICB0ZXh0LnNldFBhZGRpbmcoMCwgMzAsIDAsIDApOwogICAgICAgIGJveC5hZGRWaWV3KHRleHQpOwogICAgICAgIHNldENvbnRlbnRWaWV3KGJveCk7CiAgICAgICAgam9icy5leGVjdXRlKCgpIC0+IHsKICAgICAgICAgICAgUGFja2FnZUluc3RhbGxlciBtZ3IgPSBnZXRQYWNrYWdlTWFuYWdlcigpLmdldFBhY2thZ2VJbnN0YWxsZXIoKTsKICAgICAgICAgICAgaW50IHNpZCA9IC0xOwogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgUGFja2FnZUluc3RhbGxlci5TZXNzaW9uUGFyYW1zIG9wdHMgPSBuZXcgUGFja2FnZUluc3RhbGxlci5TZXNzaW9uUGFyYW1zKFBhY2thZ2VJbnN0YWxsZXIuU2Vzc2lvblBhcmFtcy5NT0RFX0ZVTExfSU5TVEFMTCk7CiAgICAgICAgICAgICAgICBvcHRzLnNldEFwcFBhY2thZ2VOYW1lKHBrZyk7CiAgICAgICAgICAgICAgICBsb25nIHNpemUgPSAwOwogICAgICAgICAgICAgICAgZm9yIChGaWxlIGZpbGUgOiBmaWxlcykgc2l6ZSArPSBmaWxlLmxlbmd0aCgpOwogICAgICAgICAgICAgICAgb3B0cy5zZXRTaXplKHNpemUpOwogICAgICAgICAgICAgICAgc2lkID0gbWdyLmNyZWF0ZVNlc3Npb24ob3B0cyk7CiAgICAgICAgICAgICAgICB0cnkgKFBhY2thZ2VJbnN0YWxsZXIuU2Vzc2lvbiBzZXNzID0gbWdyLm9wZW5TZXNzaW9uKHNpZCkpIHsKICAgICAgICAgICAgICAgICAgICBieXRlW10gYnVmID0gbmV3IGJ5dGVbNjU1MzZdOwogICAgICAgICAgICAgICAgICAgIGludCBpZHggPSAwOwogICAgICAgICAgICAgICAgICAgIGZvciAoRmlsZSBmaWxlIDogZmlsZXMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IChGaWxlSW5wdXRTdHJlYW0gaW4gPSBuZXcgRmlsZUlucHV0U3RyZWFtKGZpbGUpOyBPdXRwdXRTdHJlYW0gb3V0ID0gc2Vzcy5vcGVuV3JpdGUoaWR4ID09IDAgPyAiYmFzZS5hcGsiIDogInBhcnRfIiArIGlkeCArICIuYXBrIiwgMCwgZmlsZS5sZW5ndGgoKSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGludCBnb3Q7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aGlsZSAoKGdvdCA9IGluLnJlYWQoYnVmKSkgIT0gLTEpIG91dC53cml0ZShidWYsIDAsIGdvdCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZXNzLmZzeW5jKG91dCk7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgaWR4Kys7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIEludGVudCBjYiA9IG5ldyBJbnRlbnQodGhpcywgSW5zdGFsbFJlc3VsdC5jbGFzcykucHV0RXh0cmEoInBrZyIsIHBrZykucHV0RXh0cmEoImxhYmVsIiwgbGFiZWwpLnB1dEV4dHJhKCJzaWQiLCBzaWQpOwogICAgICAgICAgICAgICAgICAgIFBlbmRpbmdJbnRlbnQgZG9uZSA9IFBlbmRpbmdJbnRlbnQuZ2V0QnJvYWRjYXN0KHRoaXMsIHNpZCwgY2IsIFBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVCB8IFBlbmRpbmdJbnRlbnQuRkxBR19NVVRBQkxFKTsKICAgICAgICAgICAgICAgICAgICBzZXNzLmNvbW1pdChkb25lLmdldEludGVudFNlbmRlcigpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGVycikgewogICAgICAgICAgICAgICAgaWYgKHNpZCA+PSAwKSB0cnkgeyBtZ3IuYWJhbmRvblNlc3Npb24oc2lkKTsgfSBjYXRjaCAoUnVudGltZUV4Y2VwdGlvbiBpZ25vcmVkKSB7IH0KICAgICAgICAgICAgICAgIHJ1bk9uVWlUaHJlYWQoKCkgLT4geyBidXN5ID0gZmFsc2U7IGZhaWwoIkNvdWxkIG5vdCBjbG9uZSB0aGlzIGFwcDogIiArIGVyci5nZXRNZXNzYWdlKCkpOyB9KTsKICAgICAgICAgICAgfQogICAgICAgIH0pOwogICAgfQogICAgcHJpdmF0ZSB2b2lkIHNob3dSZXN1bHQoSW50ZW50IGludGVudCkgewogICAgICAgIGJ1c3kgPSBmYWxzZTsKICAgICAgICBMaW5lYXJMYXlvdXQgcGFnZSA9IG5ldyBMaW5lYXJMYXlvdXQodGhpcyk7CiAgICAgICAgcGFnZS5zZXRPcmllbnRhdGlvbihMaW5lYXJMYXlvdXQuVkVSVElDQUwpOwogICAgICAgIHBhZ2Uuc2V0R3Jhdml0eShHcmF2aXR5LkNFTlRFUik7CiAgICAgICAgcGFnZS5zZXRQYWRkaW5nKDQwLDQwLDQwLDQwKTsKICAgICAgICBUZXh0VmlldyB0aXRsZSA9IG5ldyBUZXh0Vmlldyh0aGlzKTsKICAgICAgICB0aXRsZS5zZXRUZXh0KCJDbG9uZSByZWFkeSIpOwogICAgICAgIHRpdGxlLnNldFRleHRTaXplKDI0KTsKICAgICAgICBwYWdlLmFkZFZpZXcodGl0bGUpOwogICAgICAgIGFuZHJvaWQud2lkZ2V0LkJ1dHRvbiBiYWNrID0gbmV3IGFuZHJvaWQud2lkZ2V0LkJ1dHRvbih0aGlzKTsKICAgICAgICBiYWNrLnNldFRleHQoIkJhY2sgdG8gY2xvbmVzIik7CiAgICAgICAgYmFjay5zZXRPbkNsaWNrTGlzdGVuZXIodiAtPiB7IHN0YXJ0QWN0aXZpdHkobmV3IEludGVudCh0aGlzLCBNYWluQWN0aXZpdHkuY2xhc3MpKTsgZmluaXNoKCk7IH0pOwogICAgICAgIHBhZ2UuYWRkVmlldyhiYWNrKTsKICAgICAgICBzZXRDb250ZW50VmlldyhwYWdlKTsKICAgICAgICBib29sZWFuIG9rID0gaW50ZW50LmdldEJvb2xlYW5FeHRyYSgib2siLCBmYWxzZSk7CiAgICAgICAgcGtnID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJwa2ciKTsKICAgICAgICBpZiAoIW9rKSB7IGZhaWwoaW50ZW50LmdldFN0cmluZ0V4dHJhKCJlcnJvciIpKTsgcmV0dXJuOyB9CiAgICAgICAgbmV3IEFsZXJ0RGlhbG9nLkJ1aWxkZXIodGhpcykuc2V0VGl0bGUoIkNsb25lIHJlYWR5IikKICAgICAgICAgICAgLnNldE1lc3NhZ2UoIllvdSBjYW4gb3BlbiB0aGUgbmV3IGNvcHkgbm93LCBvciBmaW5kIGl0IGluIEFwcCBDbG9uZXIgYW5kIHlvdXIgbGF1bmNoZXIncyBXb3JrIGFwcHMuIikKICAgICAgICAgICAgLnNldFBvc2l0aXZlQnV0dG9uKCJPcGVuIiwgKGQsdykgLT4gb3BlbigpKS5zZXROZXV0cmFsQnV0dG9uKCJBZGQgdG8gaG9tZSIsIChkLHcpIC0+IHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgQXBwbGljYXRpb25JbmZvIGluZm8gPSBnZXRQYWNrYWdlTWFuYWdlcigpLmdldEFwcGxpY2F0aW9uSW5mbyhwa2csIDApOwogICAgICAgICAgICAgICAgICAgIEFwcHMuQXBwIGFwcCA9IG5ldyBBcHBzLkFwcCgpOwogICAgICAgICAgICAgICAgICAgIGFwcC5wa2cgPSBwa2c7CiAgICAgICAgICAgICAgICAgICAgYXBwLmxhYmVsID0gaW5mby5sb2FkTGFiZWwoZ2V0UGFja2FnZU1hbmFnZXIoKSkudG9TdHJpbmcoKTsKICAgICAgICAgICAgICAgICAgICBhcHAuaWNvbiA9IEFwcHMuc21hbGwodGhpcywgaW5mby5sb2FkSWNvbihnZXRQYWNrYWdlTWFuYWdlcigpKSk7CiAgICAgICAgICAgICAgICAgICAgYXBwLnVzZXIgPSBhbmRyb2lkLm9zLlByb2Nlc3MubXlVc2VySGFuZGxlKCk7CiAgICAgICAgICAgICAgICAgICAgU2hvcnRjdXRzLmFzayh0aGlzLCBhcHApOwogICAgICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGVycikgeyBmYWlsKGVyci5nZXRNZXNzYWdlKCkpOyB9CiAgICAgICAgICAgIH0pLnNldE5lZ2F0aXZlQnV0dG9uKCJEb25lIiwgKGQsdykgLT4gZmluaXNoKCkpLnNldE9uQ2FuY2VsTGlzdGVuZXIoZCAtPiBmaW5pc2goKSkuc2hvdygpOwogICAgfQogICAgcHJpdmF0ZSB2b2lkIG9wZW4oKSB7CiAgICAgICAgSW50ZW50IGludGVudCA9IGdldFBhY2thZ2VNYW5hZ2VyKCkuZ2V0TGF1bmNoSW50ZW50Rm9yUGFja2FnZShwa2cpOwogICAgICAgIGlmIChpbnRlbnQgPT0gbnVsbCkgeyBmYWlsKCJUaGlzIGFwcCBoYXMgbm8gaG9tZSBzY3JlZW4gYWN0aXZpdHkuIE9wZW4gaXRzIHNldHRpbmdzIHRvIG1hbmFnZSBpdC4iKTsgcmV0dXJuOyB9CiAgICAgICAgc3RhcnRBY3Rpdml0eShpbnRlbnQpOwogICAgICAgIGZpbmlzaCgpOwogICAgfQogICAgcHJpdmF0ZSB2b2lkIGZhaWwoU3RyaW5nIHRleHQpIHsKICAgICAgICBuZXcgQWxlcnREaWFsb2cuQnVpbGRlcih0aGlzKS5zZXRUaXRsZSgiQXBwIENsb25lciIpLnNldE1lc3NhZ2UodGV4dCA9PSBudWxsID8gIkFuZHJvaWQgY291bGQgbm90IGNvbXBsZXRlIHRoaXMgcmVxdWVzdC4iIDogdGV4dCkKICAgICAgICAgICAgLnNldFBvc2l0aXZlQnV0dG9uKCJPSyIsIChkLHcpIC0+IGZpbmlzaCgpKS5zZXRPbkNhbmNlbExpc3RlbmVyKGQgLT4gZmluaXNoKCkpLnNob3coKTsKICAgIH0KICAgIHN0YXRpYyBib29sZWFuIGRlbGl2ZXIoSW50ZW50IGludGVudCkgewogICAgICAgIENsb25lQWN0aXZpdHkgYWN0ID0gYWN0aXZlLmdldCgpOwogICAgICAgIGlmIChhY3QgPT0gbnVsbCB8fCBhY3QuaXNGaW5pc2hpbmcoKSB8fCBhY3QuaXNEZXN0cm95ZWQoKSB8fCAhamF2YS51dGlsLk9iamVjdHMuZXF1YWxzKGFjdC5wa2csIGludGVudC5nZXRTdHJpbmdFeHRyYSgicGtnIikpKSByZXR1cm4gZmFsc2U7CiAgICAgICAgYWN0LnNob3dSZXN1bHQoaW50ZW50KTsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KICAgIEBPdmVycmlkZSBwdWJsaWMgdm9pZCBvbkJhY2tQcmVzc2VkKCkgeyBpZiAoIWJ1c3kpIHN1cGVyLm9uQmFja1ByZXNzZWQoKTsgfQogICAgQE92ZXJyaWRlIHB1YmxpYyB2b2lkIG9uRGVzdHJveSgpIHsgaWYgKGFjdGl2ZS5nZXQoKSA9PSB0aGlzKSBhY3RpdmUuY2xlYXIoKTsgam9icy5zaHV0ZG93bigpOyBzdXBlci5vbkRlc3Ryb3koKTsgfQp9Cg==
+package com.vyperia.appcloner;
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.app.PendingIntent;
+import android.content.Intent;
+import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageInstaller;
+import android.content.pm.PackageManager;
+import android.os.Bundle;
+import android.view.Gravity;
+import android.widget.LinearLayout;
+import android.widget.ProgressBar;
+import android.widget.TextView;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.OutputStream;
+import java.util.ArrayList;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+public class CloneActivity extends Activity {
+    private static java.lang.ref.WeakReference<CloneActivity> active = new java.lang.ref.WeakReference<>(null);
+    private final ExecutorService jobs = Executors.newSingleThreadExecutor();
+    private String pkg, label;
+    private ArrayList<File> files;
+    private boolean busy;
+
+    @Override public void onCreate(Bundle state) {
+        super.onCreate(state);
+        active = new java.lang.ref.WeakReference<>(this);
+        if (!Profile.owner(this)) { fail("Open App Cloner in your personal apps and set up the clone space first."); return; }
+        try {
+            pkg = getIntent().getStringExtra("pkg");
+            if (pkg == null || !pkg.matches("[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+") || pkg.equals(getPackageName())) throw new IllegalArgumentException("Choose a valid app.");
+            try {
+                ApplicationInfo info = getPackageManager().getApplicationInfo(pkg, 0);
+                if ((info.flags & ApplicationInfo.FLAG_INSTALLED) != 0) {
+                    new AlertDialog.Builder(this).setTitle("Already cloned").setMessage("This app already has its own copy. Its saved login and data have been kept.")
+                        .setPositiveButton("Open", (d,w) -> open()).setNegativeButton("Close", (d,w) -> finish()).setOnCancelListener(d -> finish()).show();
+                    return;
+                }
+            } catch (PackageManager.NameNotFoundException ignored) { }
+            files = new ArrayList<>();
+            files.add(valid(getIntent().getStringExtra("base")));
+            String[] splits = getIntent().getStringArrayExtra("splits");
+            if (splits != null) {
+                if (splits.length > 256) throw new IllegalArgumentException("This app has too many APK parts.");
+                for (String path : splits) files.add(valid(path));
+            }
+            PackageInfo pack = getPackageManager().getPackageArchiveInfo(files.get(0).getPath(), 0);
+            if (pack == null || !pkg.equals(pack.packageName)) throw new IllegalArgumentException("The app changed. Refresh the list and try again.");
+            pack.applicationInfo.sourceDir = files.get(0).getPath();
+            pack.applicationInfo.publicSourceDir = files.get(0).getPath();
+            label = pack.applicationInfo.loadLabel(getPackageManager()).toString();
+            new AlertDialog.Builder(this).setTitle("Clone " + label + "?")
+                .setMessage("The new copy starts with fresh data, so you can sign in with another account. Your original app keeps its data.")
+                .setPositiveButton("Clone", (d,w) -> install()).setNegativeButton("Cancel", (d,w) -> finish()).setOnCancelListener(d -> finish()).show();
+        } catch (Exception err) { fail(err.getMessage()); }
+    }
+    private File valid(String path) throws Exception {
+        if (path == null) throw new IllegalArgumentException("The app's APK could not be found.");
+        File file = new File(path).getCanonicalFile();
+        String real = file.getPath();
+        if (!(real.startsWith("/data/app/") || real.startsWith("/system/") || real.startsWith("/product/") || real.startsWith("/vendor/") || real.startsWith("/system_ext/")) || !real.endsWith(".apk") || !file.isFile() || !file.canRead()) throw new IllegalArgumentException("Android did not allow access to this app's APK. Update the original app, then try again.");
+        return file;
+    }
+    private void install() {
+        busy = true;
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setGravity(Gravity.CENTER);
+        box.setPadding(40, 40, 40, 40);
+        box.addView(new ProgressBar(this));
+        TextView text = new TextView(this);
+        text.setText("Cloning " + label + "…\nLarge apps can take a moment.");
+        text.setGravity(Gravity.CENTER);
+        text.setTextSize(18);
+        text.setPadding(0, 30, 0, 0);
+        box.addView(text);
+        setContentView(box);
+        jobs.execute(() -> {
+            PackageInstaller mgr = getPackageManager().getPackageInstaller();
+            int sid = -1;
+            try {
+                PackageInstaller.SessionParams opts = new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);
+                opts.setAppPackageName(pkg);
+                long size = 0;
+                for (File file : files) size += file.length();
+                opts.setSize(size);
+                sid = mgr.createSession(opts);
+                try (PackageInstaller.Session sess = mgr.openSession(sid)) {
+                    byte[] buf = new byte[65536];
+                    int idx = 0;
+                    for (File file : files) {
+                        try (FileInputStream in = new FileInputStream(file); OutputStream out = sess.openWrite(idx == 0 ? "base.apk" : "part_" + idx + ".apk", 0, file.length())) {
+                            int got;
+                            while ((got = in.read(buf)) != -1) out.write(buf, 0, got);
+                            sess.fsync(out);
+                        }
+                        idx++;
+                    }
+                    Intent cb = new Intent(this, InstallResult.class).putExtra("pkg", pkg).putExtra("label", label).putExtra("sid", sid);
+                    PendingIntent done = PendingIntent.getBroadcast(this, sid, cb, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_MUTABLE);
+                    sess.commit(done.getIntentSender());
+                }
+            } catch (Exception err) {
+                if (sid >= 0) try { mgr.abandonSession(sid); } catch (RuntimeException ignored) { }
+                runOnUiThread(() -> { busy = false; fail("Could not clone this app: " + err.getMessage()); });
+            }
+        });
+    }
+    private void showResult(Intent intent) {
+        busy = false;
+        LinearLayout page = new LinearLayout(this);
+        page.setOrientation(LinearLayout.VERTICAL);
+        page.setGravity(Gravity.CENTER);
+        page.setPadding(40,40,40,40);
+        TextView title = new TextView(this);
+        title.setText("Clone ready");
+        title.setTextSize(24);
+        page.addView(title);
+        android.widget.Button back = new android.widget.Button(this);
+        back.setText("Back to clones");
+        back.setOnClickListener(v -> { startActivity(new Intent(this, MainActivity.class)); finish(); });
+        page.addView(back);
+        setContentView(page);
+        boolean ok = intent.getBooleanExtra("ok", false);
+        pkg = intent.getStringExtra("pkg");
+        if (!ok) { fail(intent.getStringExtra("error")); return; }
+        new AlertDialog.Builder(this).setTitle("Clone ready")
+            .setMessage("You can open the new copy now, or find it in App Cloner and your launcher's Work apps.")
+            .setPositiveButton("Open", (d,w) -> open()).setNeutralButton("Add to home", (d,w) -> {
+                try {
+                    ApplicationInfo info = getPackageManager().getApplicationInfo(pkg, 0);
+                    Apps.App app = new Apps.App();
+                    app.pkg = pkg;
+                    app.label = info.loadLabel(getPackageManager()).toString();
+                    app.icon = Apps.small(this, info.loadIcon(getPackageManager()));
+                    app.user = android.os.Process.myUserHandle();
+                    Shortcuts.ask(this, app);
+                } catch (Exception err) { fail(err.getMessage()); }
+            }).setNegativeButton("Done", (d,w) -> finish()).setOnCancelListener(d -> finish()).show();
+    }
+    private void open() {
+        Intent intent = getPackageManager().getLaunchIntentForPackage(pkg);
+        if (intent == null) { fail("This app has no home screen activity. Open its settings to manage it."); return; }
+        startActivity(intent);
+        finish();
+    }
+    private void fail(String text) {
+        new AlertDialog.Builder(this).setTitle("App Cloner").setMessage(text == null ? "Android could not complete this request." : text)
+            .setPositiveButton("OK", (d,w) -> finish()).setOnCancelListener(d -> finish()).show();
+    }
+    static boolean deliver(Intent intent) {
+        CloneActivity act = active.get();
+        if (act == null || act.isFinishing() || act.isDestroyed() || !java.util.Objects.equals(act.pkg, intent.getStringExtra("pkg"))) return false;
+        act.showResult(intent);
+        return true;
+    }
+    @Override public void onBackPressed() { if (!busy) super.onBackPressed(); }
+    @Override public void onDestroy() { if (active.get() == this) active.clear(); jobs.shutdown(); super.onDestroy(); }
+}

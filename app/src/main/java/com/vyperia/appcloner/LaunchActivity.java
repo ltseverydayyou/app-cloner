@@ -1,1 +1,36 @@
-cGFja2FnZSBjb20udnlwZXJpYS5hcHBjbG9uZXI7CgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHk7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLkxhdW5jaGVyQWN0aXZpdHlJbmZvOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLkxhdW5jaGVyQXBwczsKaW1wb3J0IGFuZHJvaWQubmV0LlVyaTsKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlOwppbXBvcnQgYW5kcm9pZC5vcy5Qcm9jZXNzOwppbXBvcnQgYW5kcm9pZC5vcy5Vc2VySGFuZGxlOwppbXBvcnQgYW5kcm9pZC5vcy5Vc2VyTWFuYWdlcjsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRvYXN0OwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CgpwdWJsaWMgY2xhc3MgTGF1bmNoQWN0aXZpdHkgZXh0ZW5kcyBBY3Rpdml0eSB7CiAgICBAT3ZlcnJpZGUgcHVibGljIHZvaWQgb25DcmVhdGUoQnVuZGxlIHN0YXRlKSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoc3RhdGUpOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIFVyaSBkYXRhID0gZ2V0SW50ZW50KCkuZ2V0RGF0YSgpOwogICAgICAgICAgICBpZiAoZGF0YSA9PSBudWxsIHx8ICEiYXBwY2xvbmVyIi5lcXVhbHMoZGF0YS5nZXRTY2hlbWUoKSkgfHwgISJsYXVuY2giLmVxdWFscyhkYXRhLmdldEhvc3QoKSkgfHwgZGF0YS5nZXRQYXRoU2VnbWVudHMoKS5zaXplKCkgIT0gMikgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiSW52YWxpZCBzaG9ydGN1dC4iKTsKICAgICAgICAgICAgVXNlck1hbmFnZXIgdXNlcnMgPSBnZXRTeXN0ZW1TZXJ2aWNlKFVzZXJNYW5hZ2VyLmNsYXNzKTsKICAgICAgICAgICAgVXNlckhhbmRsZSB1c2VyID0gdXNlcnMuZ2V0VXNlckZvclNlcmlhbE51bWJlcihMb25nLnBhcnNlTG9uZyhkYXRhLmdldFBhdGhTZWdtZW50cygpLmdldCgwKSkpOwogICAgICAgICAgICBTdHJpbmcgcGtnID0gZGF0YS5nZXRQYXRoU2VnbWVudHMoKS5nZXQoMSk7CiAgICAgICAgICAgIGlmICh1c2VyID09IG51bGwgfHwgIXVzZXJzLmdldFVzZXJQcm9maWxlcygpLmNvbnRhaW5zKHVzZXIpKSB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJUaGUgY2xvbmUgc3BhY2UgaGFzIGJlZW4gcmVtb3ZlZC4iKTsKICAgICAgICAgICAgaWYgKHVzZXIuZXF1YWxzKFByb2Nlc3MubXlVc2VySGFuZGxlKCkpICYmICFQcm9maWxlLmluc2lkZSh0aGlzKSkgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiVGhpcyBzaG9ydGN1dCBkb2VzIG5vdCBwb2ludCB0byBhIGNsb25lLiIpOwogICAgICAgICAgICBMYXVuY2hlckFwcHMgbWdyID0gZ2V0U3lzdGVtU2VydmljZShMYXVuY2hlckFwcHMuY2xhc3MpOwogICAgICAgICAgICBMaXN0PExhdW5jaGVyQWN0aXZpdHlJbmZvPiBhcHBzID0gbWdyLmdldEFjdGl2aXR5TGlzdChwa2csIHVzZXIpOwogICAgICAgICAgICBpZiAoYXBwcy5pc0VtcHR5KCkpIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIlRoZSBjbG9uZSBpcyB1bmF2YWlsYWJsZS4gVHVybiBvbiBXb3JrIGFwcHMgb3IgY2xvbmUgdGhlIGFwcCBhZ2Fpbi4iKTsKICAgICAgICAgICAgbWdyLnN0YXJ0TWFpbkFjdGl2aXR5KGFwcHMuZ2V0KDApLmdldENvbXBvbmVudE5hbWUoKSwgdXNlciwgbnVsbCwgbnVsbCk7CiAgICAgICAgfSBjYXRjaCAoUnVudGltZUV4Y2VwdGlvbiBlcnIpIHsKICAgICAgICAgICAgVG9hc3QubWFrZVRleHQodGhpcywgIkNvdWxkIG5vdCBvcGVuIGNsb25lOiAiICsgZXJyLmdldE1lc3NhZ2UoKSwgVG9hc3QuTEVOR1RIX0xPTkcpLnNob3coKTsKICAgICAgICAgICAgc3RhcnRBY3Rpdml0eShuZXcgSW50ZW50KHRoaXMsIE1haW5BY3Rpdml0eS5jbGFzcykpOwogICAgICAgIH0KICAgICAgICBmaW5pc2goKTsKICAgIH0KfQo=
+package com.vyperia.appcloner;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.content.pm.LauncherActivityInfo;
+import android.content.pm.LauncherApps;
+import android.net.Uri;
+import android.os.Bundle;
+import android.os.Process;
+import android.os.UserHandle;
+import android.os.UserManager;
+import android.widget.Toast;
+import java.util.List;
+
+public class LaunchActivity extends Activity {
+    @Override public void onCreate(Bundle state) {
+        super.onCreate(state);
+        try {
+            Uri data = getIntent().getData();
+            if (data == null || !"appcloner".equals(data.getScheme()) || !"launch".equals(data.getHost()) || data.getPathSegments().size() != 2) throw new IllegalArgumentException("Invalid shortcut.");
+            UserManager users = getSystemService(UserManager.class);
+            UserHandle user = users.getUserForSerialNumber(Long.parseLong(data.getPathSegments().get(0)));
+            String pkg = data.getPathSegments().get(1);
+            if (user == null || !users.getUserProfiles().contains(user)) throw new IllegalArgumentException("The clone space has been removed.");
+            if (user.equals(Process.myUserHandle()) && !Profile.inside(this)) throw new IllegalArgumentException("This shortcut does not point to a clone.");
+            LauncherApps mgr = getSystemService(LauncherApps.class);
+            List<LauncherActivityInfo> apps = mgr.getActivityList(pkg, user);
+            if (apps.isEmpty()) throw new IllegalArgumentException("The clone is unavailable. Turn on Work apps or clone the app again.");
+            mgr.startMainActivity(apps.get(0).getComponentName(), user, null, null);
+        } catch (RuntimeException err) {
+            Toast.makeText(this, "Could not open clone: " + err.getMessage(), Toast.LENGTH_LONG).show();
+            startActivity(new Intent(this, MainActivity.class));
+        }
+        finish();
+    }
+}

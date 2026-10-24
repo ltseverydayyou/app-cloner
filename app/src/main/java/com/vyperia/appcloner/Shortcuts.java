@@ -1,1 +1,64 @@
-cGFja2FnZSBjb20udnlwZXJpYS5hcHBjbG9uZXI7CgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHk7CmltcG9ydCBhbmRyb2lkLmFwcC5BbGVydERpYWxvZzsKaW1wb3J0IGFuZHJvaWQuYXBwLlBlbmRpbmdJbnRlbnQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlNob3J0Y3V0SW5mbzsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5TaG9ydGN1dE1hbmFnZXI7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcDsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzOwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcjsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQ7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkljb247CmltcG9ydCBhbmRyb2lkLm5ldC5Vcmk7CmltcG9ydCBhbmRyb2lkLm9zLlVzZXJNYW5hZ2VyOwppbXBvcnQgYW5kcm9pZC53aWRnZXQuRWRpdFRleHQ7CmltcG9ydCBhbmRyb2lkLndpZGdldC5Ub2FzdDsKCmZpbmFsIGNsYXNzIFNob3J0Y3V0cyB7CiAgICBzdGF0aWMgdm9pZCBhc2soQWN0aXZpdHkgYWN0LCBBcHBzLkFwcCBhcHApIHsKICAgICAgICBTaG9ydGN1dE1hbmFnZXIgbWdyID0gYWN0LmdldFN5c3RlbVNlcnZpY2UoU2hvcnRjdXRNYW5hZ2VyLmNsYXNzKTsKICAgICAgICBpZiAoIW1nci5pc1JlcXVlc3RQaW5TaG9ydGN1dFN1cHBvcnRlZCgpKSB7CiAgICAgICAgICAgIG5ldyBBbGVydERpYWxvZy5CdWlsZGVyKGFjdCkuc2V0VGl0bGUoIkhvbWUgc2NyZWVuIHNob3J0Y3V0cyIpCiAgICAgICAgICAgICAgICAuc2V0TWVzc2FnZSgiWW91ciBsYXVuY2hlciBkb2VzIG5vdCBhY2NlcHQgc2hvcnRjdXRzIGZyb20gYXBwcy4gRmluZCB0aGUgY2xvbmVkIGFwcCBpbiB0aGUgV29yayB0YWIgb3IgYXBwIGRyYXdlciwgdGhlbiBob2xkIGl0cyBpY29uIGFuZCBkcmFnIGl0IG9udG8geW91ciBob21lIHNjcmVlbi4iKQogICAgICAgICAgICAgICAgLnNldFBvc2l0aXZlQnV0dG9uKCJPSyIsIG51bGwpLnNob3coKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBFZGl0VGV4dCBuYW1lID0gbmV3IEVkaXRUZXh0KGFjdCk7CiAgICAgICAgbmFtZS5zZXRTaW5nbGVMaW5lKHRydWUpOwogICAgICAgIG5hbWUuc2V0VGV4dChhcHAubGFiZWwgKyAiIMK3IENsb25lIik7CiAgICAgICAgbmFtZS5zZXRTZWxlY3RBbGxPbkZvY3VzKHRydWUpOwogICAgICAgIG5ldyBBbGVydERpYWxvZy5CdWlsZGVyKGFjdCkuc2V0VGl0bGUoIkFkZCB0byBob21lIHNjcmVlbiIpLnNldE1lc3NhZ2UoIkNob29zZSBhIG5hbWUuIFlvdXIgbGF1bmNoZXIgd2lsbCBhc2sgeW91IHRvIGNvbmZpcm0uIikKICAgICAgICAgICAgLnNldFZpZXcobmFtZSkuc2V0TmVnYXRpdmVCdXR0b24oIkNhbmNlbCIsIG51bGwpLnNldFBvc2l0aXZlQnV0dG9uKCJBZGQiLCAoZCwgdykgLT4gewogICAgICAgICAgICAgICAgU3RyaW5nIGxhYmVsID0gbmFtZS5nZXRUZXh0KCkudG9TdHJpbmcoKS50cmltKCk7CiAgICAgICAgICAgICAgICBpZiAobGFiZWwuaXNFbXB0eSgpKSBsYWJlbCA9IGFwcC5sYWJlbCArICIgwrcgQ2xvbmUiOwogICAgICAgICAgICAgICAgbG9uZyB1c2VyID0gYWN0LmdldFN5c3RlbVNlcnZpY2UoVXNlck1hbmFnZXIuY2xhc3MpLmdldFNlcmlhbE51bWJlckZvclVzZXIoYXBwLnVzZXIpOwogICAgICAgICAgICAgICAgSW50ZW50IGxhdW5jaCA9IG5ldyBJbnRlbnQoYWN0LCBMYXVuY2hBY3Rpdml0eS5jbGFzcykuc2V0QWN0aW9uKEludGVudC5BQ1RJT05fVklFVykKICAgICAgICAgICAgICAgICAgICAuc2V0RGF0YShVcmkucGFyc2UoImFwcGNsb25lcjovL2xhdW5jaC8iICsgdXNlciArICIvIiArIGFwcC5wa2cpKQogICAgICAgICAgICAgICAgICAgIC5hZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSyB8IEludGVudC5GTEFHX0FDVElWSVRZX0NMRUFSX1RPUCk7CiAgICAgICAgICAgICAgICBCaXRtYXAgYm1wID0gQml0bWFwLmNyZWF0ZUJpdG1hcCgxOTIsIDE5MiwgQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgpOwogICAgICAgICAgICAgICAgQ2FudmFzIGN2cyA9IG5ldyBDYW52YXMoYm1wKTsKICAgICAgICAgICAgICAgIGFwcC5pY29uLnNldEJvdW5kcygxMCwgMTAsIDE3NCwgMTc0KTsKICAgICAgICAgICAgICAgIGFwcC5pY29uLmRyYXcoY3ZzKTsKICAgICAgICAgICAgICAgIFBhaW50IHBlbiA9IG5ldyBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpOwogICAgICAgICAgICAgICAgcGVuLnNldENvbG9yKENvbG9yLnJnYigxOTAsIDIzNywgMTEyKSk7CiAgICAgICAgICAgICAgICBjdnMuZHJhd1JvdW5kUmVjdCgxMjQsIDEyNCwgMTg4LCAxODgsIDEyLCAxMiwgcGVuKTsKICAgICAgICAgICAgICAgIHBlbi5zZXRDb2xvcihDb2xvci5yZ2IoMTcsIDIxLCAxOCkpOwogICAgICAgICAgICAgICAgcGVuLnNldFRleHRBbGlnbihQYWludC5BbGlnbi5DRU5URVIpOwogICAgICAgICAgICAgICAgcGVuLnNldFR5cGVmYWNlKGFuZHJvaWQuZ3JhcGhpY3MuVHlwZWZhY2UuREVGQVVMVF9CT0xEKTsKICAgICAgICAgICAgICAgIHBlbi5zZXRUZXh0U2l6ZSg0NSk7CiAgICAgICAgICAgICAgICBjdnMuZHJhd1RleHQoIjIiLCAxNTYsIDE3MywgcGVuKTsKICAgICAgICAgICAgICAgIFN0cmluZyBpZCA9ICJjbG9uZV8iICsgdXNlciArICJfIiArIGFwcC5wa2c7CiAgICAgICAgICAgICAgICBTaG9ydGN1dEluZm8gaW5mbyA9IG5ldyBTaG9ydGN1dEluZm8uQnVpbGRlcihhY3QsIGlkKS5zZXRTaG9ydExhYmVsKGxhYmVsKQogICAgICAgICAgICAgICAgICAgIC5zZXRMb25nTGFiZWwobGFiZWwpLnNldEljb24oSWNvbi5jcmVhdGVXaXRoQml0bWFwKGJtcCkpLnNldEludGVudChsYXVuY2gpLmJ1aWxkKCk7CiAgICAgICAgICAgICAgICBJbnRlbnQgZG9uZSA9IG5ldyBJbnRlbnQoYWN0LCBQaW5SZXN1bHQuY2xhc3MpOwogICAgICAgICAgICAgICAgUGVuZGluZ0ludGVudCBjYiA9IFBlbmRpbmdJbnRlbnQuZ2V0QnJvYWRjYXN0KGFjdCwgaWQuaGFzaENvZGUoKSwgZG9uZSwgUGVuZGluZ0ludGVudC5GTEFHX1VQREFURV9DVVJSRU5UIHwgUGVuZGluZ0ludGVudC5GTEFHX0lNTVVUQUJMRSk7CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIGlmICghbWdyLnJlcXVlc3RQaW5TaG9ydGN1dChpbmZvLCBjYi5nZXRJbnRlbnRTZW5kZXIoKSkpIFRvYXN0Lm1ha2VUZXh0KGFjdCwgIllvdXIgbGF1bmNoZXIgY291bGQgbm90IGFkZCB0aGlzIHNob3J0Y3V0LiIsIFRvYXN0LkxFTkdUSF9MT05HKS5zaG93KCk7CiAgICAgICAgICAgICAgICB9IGNhdGNoIChSdW50aW1lRXhjZXB0aW9uIGVycikgewogICAgICAgICAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KGFjdCwgIkNvdWxkIG5vdCBhZGQgc2hvcnRjdXQ6ICIgKyBlcnIuZ2V0TWVzc2FnZSgpLCBUb2FzdC5MRU5HVEhfTE9ORykuc2hvdygpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9KS5zaG93KCk7CiAgICB9Cn0K
+package com.vyperia.appcloner;
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.app.PendingIntent;
+import android.content.Intent;
+import android.content.pm.ShortcutInfo;
+import android.content.pm.ShortcutManager;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Color;
+import android.graphics.Paint;
+import android.graphics.drawable.Icon;
+import android.net.Uri;
+import android.os.UserManager;
+import android.widget.EditText;
+import android.widget.Toast;
+
+final class Shortcuts {
+    static void ask(Activity act, Apps.App app) {
+        ShortcutManager mgr = act.getSystemService(ShortcutManager.class);
+        if (!mgr.isRequestPinShortcutSupported()) {
+            new AlertDialog.Builder(act).setTitle("Home screen shortcuts")
+                .setMessage("Your launcher does not accept shortcuts from apps. Find the cloned app in the Work tab or app drawer, then hold its icon and drag it onto your home screen.")
+                .setPositiveButton("OK", null).show();
+            return;
+        }
+        EditText name = new EditText(act);
+        name.setSingleLine(true);
+        name.setText(app.label + " · Clone");
+        name.setSelectAllOnFocus(true);
+        new AlertDialog.Builder(act).setTitle("Add to home screen").setMessage("Choose a name. Your launcher will ask you to confirm.")
+            .setView(name).setNegativeButton("Cancel", null).setPositiveButton("Add", (d, w) -> {
+                String label = name.getText().toString().trim();
+                if (label.isEmpty()) label = app.label + " · Clone";
+                long user = act.getSystemService(UserManager.class).getSerialNumberForUser(app.user);
+                Intent launch = new Intent(act, LaunchActivity.class).setAction(Intent.ACTION_VIEW)
+                    .setData(Uri.parse("appcloner://launch/" + user + "/" + app.pkg))
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+                Bitmap bmp = Bitmap.createBitmap(192, 192, Bitmap.Config.ARGB_8888);
+                Canvas cvs = new Canvas(bmp);
+                app.icon.setBounds(10, 10, 174, 174);
+                app.icon.draw(cvs);
+                Paint pen = new Paint(Paint.ANTI_ALIAS_FLAG);
+                pen.setColor(Color.rgb(190, 237, 112));
+                cvs.drawRoundRect(124, 124, 188, 188, 12, 12, pen);
+                pen.setColor(Color.rgb(17, 21, 18));
+                pen.setTextAlign(Paint.Align.CENTER);
+                pen.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
+                pen.setTextSize(45);
+                cvs.drawText("2", 156, 173, pen);
+                String id = "clone_" + user + "_" + app.pkg;
+                ShortcutInfo info = new ShortcutInfo.Builder(act, id).setShortLabel(label)
+                    .setLongLabel(label).setIcon(Icon.createWithBitmap(bmp)).setIntent(launch).build();
+                Intent done = new Intent(act, PinResult.class);
+                PendingIntent cb = PendingIntent.getBroadcast(act, id.hashCode(), done, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+                try {
+                    if (!mgr.requestPinShortcut(info, cb.getIntentSender())) Toast.makeText(act, "Your launcher could not add this shortcut.", Toast.LENGTH_LONG).show();
+                } catch (RuntimeException err) {
+                    Toast.makeText(act, "Could not add shortcut: " + err.getMessage(), Toast.LENGTH_LONG).show();
+                }
+            }).show();
+    }
+}

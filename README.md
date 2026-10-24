@@ -1,1 +1,34 @@
-IyBWeXBlcmlhIEFwcCBDbG9uZXIKCk1ha2UgYSBzZWNvbmQgY29weSBvZiBhbiBBbmRyb2lkIGFwcCBhbmQgdXNlIGFub3RoZXIgYWNjb3VudC4gRWFjaCBjb3B5IGhhcyBpdHMgb3duIGxvZ2luLCBzZXR0aW5ncyBhbmQgYXBwIGRhdGEuCgojIyBVc2UgaXQKCjEuIEluc3RhbGwgdGhlIEFQSyBhbmQgb3BlbiAqKkFwcCBDbG9uZXIqKi4KMi4gVGFwICoqU2V0IHVwIGNsb25lIHNwYWNlKiogYW5kIGZpbmlzaCBBbmRyb2lkJ3Mgc2V0dXAgc2NyZWVuLgozLiBPcGVuICoqQWRkIGFwcHMqKiwgY2hvb3NlIGFuIGFwcCBhbmQgdGFwICoqQ2xvbmUqKi4KNC4gT3BlbiB0aGUgbmV3IGNvcHkgYW5kIHNpZ24gaW4gd2l0aCBhbm90aGVyIGFjY291bnQuCjUuIFRhcCBhIGNsb25lIGFuZCBjaG9vc2UgKipBZGQgdG8gaG9tZSBzY3JlZW4qKiwgb3IgZHJhZyBpdHMgaWNvbiBmcm9tIHlvdXIgbGF1bmNoZXIncyBXb3JrIGFwcHMuCgpTdXBwb3J0cyBBbmRyb2lkIDkgYW5kIG5ld2VyLiBObyByb290LCBTaGl6dWt1LCBhZHMgb3Igc2lnbi11cCByZXF1aXJlZC4gRW5nbGlzaCBhbmQgQnVsZ2FyaWFuIGFyZSBpbmNsdWRlZDsgdGhlIGluaXRpYWwgbGFuZ3VhZ2UgZm9sbG93cyB0aGUgcGhvbmUuCgojIyBXaGF0IHRvIGV4cGVjdAoKLSBBbmRyb2lkIG5vcm1hbGx5IGFsbG93cyBvbmUgZXh0cmEgY29weSBvZiBlYWNoIGFwcCBpbiB0aGUgd29yayBwcm9maWxlLiBUaGlzIGlzIG5vdCBhbiB1bmxpbWl0ZWQtY2xvbmUgZW11bGF0b3IuCi0gVGhlIHBob25lIG5lZWRzIHdvcmsgcHJvZmlsZSBzdXBwb3J0IGFuZCBhbiBhdmFpbGFibGUgd29yayBwcm9maWxlIHNsb3QuIEFuIGV4aXN0aW5nIHdvcmsgcHJvZmlsZSBpcyBuZXZlciByZXBsYWNlZC4KLSBDb3BpZXMga2VlcCB0aGUgb3JpZ2luYWwgYXBwIHNpZ25hdHVyZS4gU2luZ2xlIGFuZCBzcGxpdCBBUEsgaW5zdGFsbGF0aW9ucyBhcmUgc3VwcG9ydGVkLgotIEFwcCB1cGRhdGVzIGFyZSBzaGFyZWQgYmV0d2VlbiBjb3BpZXMuIEFwcCBkYXRhIGFuZCBsb2dpbnMgYXJlIHNlcGFyYXRlLgotIEEgc2VwYXJhdGUgcHJvZmlsZSBkb2VzIG5vdCBndWFyYW50ZWUgdGhhdCBhIHNlcnZpY2UgdHJlYXRzIGl0IGFzIGFub3RoZXIgZGV2aWNlLCBhbGxvd3MgYW5vdGhlciBhY2NvdW50LCBvciBzdXBwb3J0cyBldmVyeSBmZWF0dXJlLgotIEhvbWUgc2NyZWVuIHNob3J0Y3V0IHN1cHBvcnQgZGVwZW5kcyBvbiB0aGUgbGF1bmNoZXIuIFdvcmsgYXBwcyBjYW4gYWxzbyBhcHBlYXIgaW4gdGhlIGFwcCBkcmF3ZXIgb3IgYSBXb3JrIGZvbGRlci4KLSBSZXNldHRpbmcgb3IgcmVtb3ZpbmcgYSBjbG9uZSBhZmZlY3RzIHRoYXQgY29weS4gUmVtb3ZpbmcgdGhlIHdvcmsgcHJvZmlsZSBkZWxldGVzIGFsbCBjbG9uZSBkYXRhLgotIFBhdXNlIHRoZSBXb3JrIHByb2ZpbGUgZnJvbSBBbmRyb2lkJ3MgcXVpY2sgc2V0dGluZ3MgdG8gc3RvcCBhbGwgY2xvbmVzIHRvZ2V0aGVyLgoKIyMgQnVpbGQKClVzZSBKREsgMTcgYW5kIEFuZHJvaWQgU0RLIDM1LiBSdW4gYC4vZ3JhZGxldyA6YXBwOmxpbnREZWJ1ZyA6YXBwOmFzc2VtYmxlRGVidWdgLgoKRm9yIGEgc2lnbmVkIHJlbGVhc2UsIHNldCBgQ0xPTkVSX0tFWVNUT1JFYCwgYENMT05FUl9TVE9SRV9QQVNTYCBhbmQgYENMT05FUl9LRVlfUEFTU2AuIFRoZSBrZXkgYWxpYXMgaXMgYGFwcC1jbG9uZXJgLiBSdW4gYC4vZ3JhZGxldyA6YXBwOmxpbnRSZWxlYXNlIDphcHA6YXNzZW1ibGVSZWxlYXNlYC4gS2VlcCB0aGUgc2lnbmluZyBrZXkgcHJpdmF0ZSBhbmQgdXNlIHRoZSBzYW1lIGtleSBmb3IgdXBkYXRlcy4KCkFwcCBjbG9uaW5nIHdvcmtzIGVudGlyZWx5IG9uIHRoZSBwaG9uZS4gVGhlIGFwcCBkb2VzIG5vdCByZXF1ZXN0IGludGVybmV0IGFjY2VzcyBvciBzZW5kIGFwcC9hY2NvdW50IGRhdGEgdG8gYSBzZXJ2ZXIuCgpBbmRyb2lkIHJlZmVyZW5jZXM6IFt3b3JrIHByb2ZpbGUgaXNvbGF0aW9uXShodHRwczovL3NvdXJjZS5hbmRyb2lkLmNvbS9kb2NzL2RldmljZXMvYWRtaW4vbWFuYWdlZC1wcm9maWxlcyksIFtwcm9maWxlIHByb3Zpc2lvbmluZ10oaHR0cHM6Ly9kZXZlbG9wZXIuYW5kcm9pZC5jb20vcmVmZXJlbmNlL2FuZHJvaWQvYXBwL2FkbWluL0RldmljZVBvbGljeU1hbmFnZXIjQUNUSU9OX1BST1ZJU0lPTl9NQU5BR0VEX1BST0ZJTEUpLCBbQVBLIGluc3RhbGxhdGlvbiBzZXNzaW9uc10oaHR0cHM6Ly9kZXZlbG9wZXIuYW5kcm9pZC5jb20vcmVmZXJlbmNlL2FuZHJvaWQvY29udGVudC9wbS9QYWNrYWdlSW5zdGFsbGVyLlNlc3Npb24pLCBbaG9tZSBzY3JlZW4gc2hvcnRjdXRzXShodHRwczovL2RldmVsb3Blci5hbmRyb2lkLmNvbS9kZXZlbG9wL3VpL3ZpZXdzL2xhdW5jaC9zaG9ydGN1dHMvY3JlYXRpbmctc2hvcnRjdXRzI3Bpbm5lZCkuCg==
+# Vyperia App Cloner
+
+Make a second copy of an Android app and use another account. Each copy has its own login, settings and app data.
+
+## Use it
+
+1. Install the APK and open **App Cloner**.
+2. Tap **Set up clone space** and finish Android's setup screen.
+3. Open **Add apps**, choose an app and tap **Clone**.
+4. Open the new copy and sign in with another account.
+5. Tap a clone and choose **Add to home screen**, or drag its icon from your launcher's Work apps.
+
+Supports Android 9 and newer. No root, Shizuku, ads or sign-up required. English and Bulgarian are included; the initial language follows the phone.
+
+## What to expect
+
+- Android normally allows one extra copy of each app in the work profile. This is not an unlimited-clone emulator.
+- The phone needs work profile support and an available work profile slot. An existing work profile is never replaced.
+- Copies keep the original app signature. Single and split APK installations are supported.
+- App updates are shared between copies. App data and logins are separate.
+- A separate profile does not guarantee that a service treats it as another device, allows another account, or supports every feature.
+- Home screen shortcut support depends on the launcher. Work apps can also appear in the app drawer or a Work folder.
+- Resetting or removing a clone affects that copy. Removing the work profile deletes all clone data.
+- Pause the Work profile from Android's quick settings to stop all clones together.
+
+## Build
+
+Use JDK 17 and Android SDK 35. Run `./gradlew :app:lintDebug :app:assembleDebug`.
+
+For a signed release, set `CLONER_KEYSTORE`, `CLONER_STORE_PASS` and `CLONER_KEY_PASS`. The key alias is `app-cloner`. Run `./gradlew :app:lintRelease :app:assembleRelease`. Keep the signing key private and use the same key for updates.
+
+App cloning works entirely on the phone. The app does not request internet access or send app/account data to a server.
+
+Android references: [work profile isolation](https://source.android.com/docs/devices/admin/managed-profiles), [profile provisioning](https://developer.android.com/reference/android/app/admin/DevicePolicyManager#ACTION_PROVISION_MANAGED_PROFILE), [APK installation sessions](https://developer.android.com/reference/android/content/pm/PackageInstaller.Session), [home screen shortcuts](https://developer.android.com/develop/ui/views/launch/shortcuts/creating-shortcuts#pinned).

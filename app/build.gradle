@@ -1,1 +1,33 @@
-cGx1Z2lucyB7IGlkICdjb20uYW5kcm9pZC5hcHBsaWNhdGlvbicgfQphbmRyb2lkIHsKICAgIG5hbWVzcGFjZSAnY29tLnZ5cGVyaWEuYXBwY2xvbmVyJwogICAgY29tcGlsZVNkayAzNQogICAgZGVmYXVsdENvbmZpZyB7CiAgICAgICAgYXBwbGljYXRpb25JZCAnY29tLnZ5cGVyaWEuYXBwY2xvbmVyJwogICAgICAgIG1pblNkayAyOAogICAgICAgIHRhcmdldFNkayAzNQogICAgICAgIHZlcnNpb25Db2RlIDEKICAgICAgICB2ZXJzaW9uTmFtZSAnMS4wLjAnCiAgICB9CiAgICBjb21waWxlT3B0aW9ucyB7CiAgICAgICAgc291cmNlQ29tcGF0aWJpbGl0eSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICAgICAgdGFyZ2V0Q29tcGF0aWJpbGl0eSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICB9CiAgICBzaWduaW5nQ29uZmlncyB7CiAgICAgICAgcmVsZWFzZSB7CiAgICAgICAgICAgIGlmIChTeXN0ZW0uZ2V0ZW52KCdDTE9ORVJfS0VZU1RPUkUnKSkgewogICAgICAgICAgICAgICAgc3RvcmVGaWxlIGZpbGUoU3lzdGVtLmdldGVudignQ0xPTkVSX0tFWVNUT1JFJykpCiAgICAgICAgICAgICAgICBzdG9yZVBhc3N3b3JkIFN5c3RlbS5nZXRlbnYoJ0NMT05FUl9TVE9SRV9QQVNTJykKICAgICAgICAgICAgICAgIGtleUFsaWFzICdhcHAtY2xvbmVyJwogICAgICAgICAgICAgICAga2V5UGFzc3dvcmQgU3lzdGVtLmdldGVudignQ0xPTkVSX0tFWV9QQVNTJykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIGJ1aWxkVHlwZXMgewogICAgICAgIHJlbGVhc2UgewogICAgICAgICAgICBtaW5pZnlFbmFibGVkIGZhbHNlCiAgICAgICAgICAgIGlmIChTeXN0ZW0uZ2V0ZW52KCdDTE9ORVJfS0VZU1RPUkUnKSkgc2lnbmluZ0NvbmZpZyBzaWduaW5nQ29uZmlncy5yZWxlYXNlCiAgICAgICAgfQogICAgfQogICAgbGludCB7IGFib3J0T25FcnJvciB0cnVlOyBkaXNhYmxlICdRdWVyeUFsbFBhY2thZ2VzUGVybWlzc2lvbicgfQp9Cg==
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.vyperia.appcloner'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.vyperia.appcloner'
+        minSdk 28
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    signingConfigs {
+        release {
+            if (System.getenv('CLONER_KEYSTORE')) {
+                storeFile file(System.getenv('CLONER_KEYSTORE'))
+                storePassword System.getenv('CLONER_STORE_PASS')
+                keyAlias 'app-cloner'
+                keyPassword System.getenv('CLONER_KEY_PASS')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (System.getenv('CLONER_KEYSTORE')) signingConfig signingConfigs.release
+        }
+    }
+    lint { abortOnError true; disable 'QueryAllPackagesPermission' }
+}

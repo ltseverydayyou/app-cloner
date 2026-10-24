@@ -1,1 +1,6 @@
-LmdyYWRsZS8KKiovYnVpbGQvCmxvY2FsLnByb3BlcnRpZXMKLmtleXMvCiouamtzCioua2V5c3RvcmUK
+.gradle/
+**/build/
+local.properties
+.keys/
+*.jks
+*.keystore
