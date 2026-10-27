@@ -54,7 +54,7 @@ public class MainActivity extends Activity {
 
     private int dp(int n) { return Math.round(n*getResources().getDisplayMetrics().density); }
     private String t(String en,String bg) { return bgLang?bg:en; }
-    private LinearLayout col() { LinearLayout v=new LinearLayout(this); v.setOrientation(1); return v; }
+    private LinearLayout col() { LinearLayout v=new LinearLayout(this); v.setOrientation(LinearLayout.VERTICAL); return v; }
     private LinearLayout row() { LinearLayout v=new LinearLayout(this); v.setGravity(Gravity.CENTER_VERTICAL); return v; }
     private GradientDrawable shape(int color) { GradientDrawable v=new GradientDrawable(); v.setColor(color); v.setCornerRadius(dp(8)); return v; }
     private TextView text(String value,int size,int color,boolean bold) {

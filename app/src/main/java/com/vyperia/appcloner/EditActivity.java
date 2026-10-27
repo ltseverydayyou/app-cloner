@@ -41,7 +41,7 @@ public class EditActivity extends Activity {
         super.onCreate(state);
         try { app=Look.find(this,getIntent().getStringExtra("key")); }
         catch (RuntimeException err) { finish(); return; }
-        LinearLayout root=new LinearLayout(this); root.setOrientation(1); root.setBackgroundColor(Look.BG);
+        LinearLayout root=new LinearLayout(this); root.setOrientation(LinearLayout.VERTICAL); root.setBackgroundColor(Look.BG);
         getWindow().setStatusBarColor(Look.BG); getWindow().setNavigationBarColor(Look.BG);
         if (android.os.Build.VERSION.SDK_INT>=30) {
             getWindow().setDecorFitsSystemWindows(false);
@@ -51,7 +51,7 @@ public class EditActivity extends Activity {
         LinearLayout head=new LinearLayout(this); head.setGravity(Gravity.CENTER_VERTICAL);
         TextView title=text("Make it yours",25); title.setTypeface(Typeface.DEFAULT_BOLD); head.addView(title,new LinearLayout.LayoutParams(0,-2,1));
         head.addView(button("Save",this::save)); root.addView(head);
-        ScrollView scroll=new ScrollView(this); LinearLayout box=new LinearLayout(this); box.setOrientation(1); scroll.addView(box); root.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
+        ScrollView scroll=new ScrollView(this); LinearLayout box=new LinearLayout(this); box.setOrientation(LinearLayout.VERTICAL); scroll.addView(box); root.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
         preview=new ImageView(this); preview.setScaleType(ImageView.ScaleType.FIT_CENTER); LinearLayout.LayoutParams icon=new LinearLayout.LayoutParams(dp(100),dp(100)); icon.gravity=Gravity.CENTER; icon.setMargins(0,dp(22),0,dp(22)); box.addView(preview,icon);
         box.addView(text("Clone name",14)); name=new EditText(this); name.setTextColor(Look.INK); name.setSingleLine(true); name.setFilters(new android.text.InputFilter[]{new android.text.InputFilter.LengthFilter(80)}); name.setText(app.label); box.addView(name);
         name.addTextChangedListener(new TextWatcher() {
