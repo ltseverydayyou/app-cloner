@@ -7,3 +7,4 @@ local.properties
 gradle/wrapper/gradle-wrapper.jar
 .engine/
 .cache/
+release/

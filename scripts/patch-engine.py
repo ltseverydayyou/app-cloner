@@ -39,4 +39,20 @@ path=base/'core/system/pm/ModernParser.java'
 path.write_text((root/'scripts/engine/ModernParser.java').read_text())
 path=base/'BlackBoxCore.java'
 path.write_text(path.read_text().replace('            startLogcat();',''))
-print('Android manifest component parser prepared')
+path=base/'core/system/pm/PackageManagerCompat.java'
+text=path.read_text()
+if 'if(serviceInfo.metaData != null)' in text:
+    start=text.index('                    if ((flags & PackageManager.GET_META_DATA) != 0) {',text.index('if ((flags & PackageManager.GET_SERVICES) != 0)'))
+    end=text.index('                }\n                pi.services =',start)
+    text=text[:start]+'                    res[num++] = serviceInfo;\n'+text[end:]
+text=text.replace('fixProcessName(p.packageName, ai.packageName);','fixProcessName(p.packageName, ai.processName);')
+path.write_text(text)
+path=base/'fake/service/ILocaleManagerProxy.java'
+path.write_text((root/'scripts/engine/ILocaleManagerProxy.java').read_text())
+path=base/'fake/hook/HookManager.java'
+text=path.read_text()
+if 'new ILocaleManagerProxy()' not in text:
+    text=text.replace('import top.niunaijun.blackbox.fake.service.IUserManagerProxy;','import top.niunaijun.blackbox.fake.service.IUserManagerProxy;\nimport top.niunaijun.blackbox.fake.service.ILocaleManagerProxy;')
+    text=text.replace('            addInjector(new IUserManagerProxy());','            addInjector(new IUserManagerProxy());\n            if (android.os.Build.VERSION.SDK_INT>=33) addInjector(new ILocaleManagerProxy());')
+path.write_text(text)
+print('Android manifest, locale and sandbox package compatibility prepared')

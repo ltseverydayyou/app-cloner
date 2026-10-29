@@ -37,7 +37,7 @@ public class CloneActivity extends Activity {
             try {
                 ApplicationInfo info = getPackageManager().getApplicationInfo(pkg, 0);
                 if ((info.flags & ApplicationInfo.FLAG_INSTALLED) != 0) {
-                    new AlertDialog.Builder(this).setTitle("Already cloned").setMessage("This app already has its own copy. Its saved login and data have been kept.")
+                    new AlertDialog.Builder(this).setTitle("Work copy already exists").setMessage("This app already has a Work copy. Its login and saved data have been kept.")
                         .setPositiveButton("Open", (d,w) -> open()).setNegativeButton("Close", (d,w) -> finish()).setOnCancelListener(d -> finish()).show();
                     return;
                 }
@@ -55,7 +55,7 @@ public class CloneActivity extends Activity {
             pack.applicationInfo.publicSourceDir = files.get(0).getPath();
             label = pack.applicationInfo.loadLabel(getPackageManager()).toString();
             new AlertDialog.Builder(this).setTitle("Clone " + label + "?")
-                .setMessage("The new copy starts with fresh data, so you can sign in with another account. Your original app keeps its data.")
+                .setMessage("Install a normal Android copy in your work profile. It starts with fresh data, so sign in again. Your original app and sandbox copies keep their data.")
                 .setPositiveButton("Clone", (d,w) -> install()).setNegativeButton("Cancel", (d,w) -> finish()).setOnCancelListener(d -> finish()).show();
         } catch (Exception err) { fail(err.getMessage()); }
     }
@@ -113,6 +113,9 @@ public class CloneActivity extends Activity {
     }
     private void showResult(Intent intent) {
         busy = false;
+        boolean ok = intent.getBooleanExtra("ok", false);
+        pkg = intent.getStringExtra("pkg");
+        if (!ok) { fail(intent.getStringExtra("error")); return; }
         LinearLayout page = new LinearLayout(this);
         page.setOrientation(LinearLayout.VERTICAL);
         page.setGravity(Gravity.CENTER);
@@ -126,9 +129,6 @@ public class CloneActivity extends Activity {
         back.setOnClickListener(v -> { startActivity(new Intent(this, MainActivity.class)); finish(); });
         page.addView(back);
         setContentView(page);
-        boolean ok = intent.getBooleanExtra("ok", false);
-        pkg = intent.getStringExtra("pkg");
-        if (!ok) { fail(intent.getStringExtra("error")); return; }
         new AlertDialog.Builder(this).setTitle("Clone ready")
             .setMessage("You can open the new copy now, or find it in App Cloner and your launcher's Work apps.")
             .setPositiveButton("Open", (d,w) -> open()).setNeutralButton("Add to home", (d,w) -> {

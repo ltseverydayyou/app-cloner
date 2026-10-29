@@ -27,6 +27,19 @@ final class Profile {
         for (UserHandle user : ctx.getSystemService(CrossProfileApps.class).getTargetUserProfiles()) return user;
         return null;
     }
+    static boolean hasWork(Context ctx) {
+        if (inside(ctx) || other(ctx) != null) return true;
+        if (dpm(ctx).isProvisioningAllowed(DevicePolicyManager.ACTION_PROVISION_MANAGED_PROFILE)) return false;
+        for (UserHandle user : ctx.getSystemService(UserManager.class).getUserProfiles())
+            if (!user.equals(android.os.Process.myUserHandle())) return true;
+        return false;
+    }
+    static Intent copyIntent(Context ctx, Apps.App app) {
+        Intent intent = new Intent(ADD).addCategory(Intent.CATEGORY_DEFAULT)
+            .putExtra("pkg",app.pkg).putExtra("base",app.base).putExtra("splits",app.splits);
+        if (owner(ctx)) intent.setComponent(new ComponentName(ctx,CloneActivity.class));
+        return intent;
+    }
     static void refresh(Context ctx) {
         ctx.getPackageManager().setComponentEnabledSetting(new ComponentName(ctx, CloneActivity.class),
             owner(ctx) ? PackageManager.COMPONENT_ENABLED_STATE_ENABLED : PackageManager.COMPONENT_ENABLED_STATE_DISABLED,

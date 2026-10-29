@@ -11,7 +11,7 @@ tools=sdk/'build-tools/35.0.0'
 suffix='.exe' if os.name=='nt' else ''
 out=root/'release'
 out.mkdir(exist_ok=True)
-target=out/'VyperiaAppCloner-v2.0.0.apk'
+target=out/'VyperiaAppCloner-v2.0.1.apk'
 with tempfile.TemporaryDirectory() as folder:
     temp=Path(folder)
     with zipfile.ZipFile(root/'app/build/outputs/apk/release/app-release.apk') as src, zipfile.ZipFile(temp/'packed.apk','w') as dest:
